@@ -370,7 +370,8 @@
       "EQ_DEFN": 0.3456,
       "EQ_GROW": 0.0,
       "EQ_INTL": 0.0,
-      "BOND": 0.2972,
+      "BOND": 0.0,
+      "CREDIT": 0.2972,
       "COMMOD": 0.1976,
       "CRYPTO": 0.0
     },
@@ -4527,16 +4528,16 @@
     "errors": []
   },
   "execution": {
-    "date": "2026-11-27",
-    "execution_level": "CAUTION",
-    "total_score": 5,
+    "date": "2026-12-02",
+    "execution_level": "WAIT",
+    "total_score": 8,
     "max_score": 18,
     "veto_applied": false,
     "dimensions": {
       "event_risk": {
-        "score": 1,
+        "score": 2,
         "max": 3,
-        "label": "3 HIGH events in 14d"
+        "label": "Employment Situation (November 2026) — NFP"
       },
       "positioning_conflict": {
         "score": 0,
@@ -4544,17 +4545,17 @@
         "label": "No conflicts"
       },
       "liquidity_risk": {
-        "score": 2,
+        "score": 3,
         "max": 3,
-        "label": "amihud: ILLIQUID"
+        "label": "amihud: ILLIQUID, sofr_ffr: ELEVATED"
       },
       "cross_asset_confirmation": {
         "score": 2,
         "max": 3,
-        "label": "COMMODITY_VS_COPPER"
+        "label": "GOLD_POSITION_VS_DXY"
       },
       "gex_regime": {
-        "score": 0,
+        "score": 1,
         "max": 3,
         "label": "GEX $-0.11B — SLIGHTLY_NEGATIVE"
       },
@@ -4564,8 +4565,8 @@
         "label": "Neutral"
       }
     },
-    "confirming_count": 17,
-    "conflicting_count": 6,
+    "confirming_count": 15,
+    "conflicting_count": 10,
     "net_assessment": "STRONGLY_CONFIRMING",
     "top_confirming": [
       "COT HYG bestätigt — COT_SP500_COMM_NET = -0.1% — kein Conflict",
@@ -4573,101 +4574,55 @@
       "COT XLU bestätigt — COT_SP500_COMM_NET = -0.1% — kein Conflict"
     ],
     "top_conflicting": [
-      "amihud: ILLIQUID — Wert: 99.58 — Liquiditäts-Risiko",
-      "COMMODITY_VS_COPPER — V16 hat 36% Commodity-Exposure aber Copper SMA50 Falling",
-      "EQUITY_TREND_DIVERGENCE — V16 hat 35% Equity aber SPY SMA50 Falling"
+      "Employment Situation (November 2026) — NFP in 48h — HIGH-Impact Event kann Richtung und Liquidität verändern",
+      "amihud: ILLIQUID — Wert: 99.15 — Liquiditäts-Risiko",
+      "sofr_ffr: ELEVATED — Wert: 14.0 — Liquiditäts-Risiko"
     ],
-    "recommendation_action": "EXECUTE_WITH_LIMITS",
-    "recommendation_short": "Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.",
+    "recommendation_action": "WAIT_FOR_CLARITY",
+    "recommendation_short": "Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.",
     "specific_actions": [],
     "event_window": {
-      "next_48h_count": 0,
-      "next_48h_events": [],
+      "next_48h_count": 1,
+      "next_48h_events": [
+        "Employment Situation (November 2026) — NFP (48h)"
+      ],
       "next_14d_count": 4,
       "convergence_week": true,
       "event_density_label": "ELEVATED"
     },
     "calendar_upcoming": [
       {
-        "date": "2026-12-01",
-        "event": "ISM Manufacturing PMI (November 2026)",
-        "impact": "MEDIUM",
-        "days_until": 4
-      },
-      {
         "date": "2026-12-04",
         "event": "Employment Situation (November 2026) — NFP",
         "impact": "HIGH",
-        "days_until": 7
+        "hours_until": 48
       },
       {
         "date": "2026-12-09",
         "event": "FOMC Rate Decision + SEP/Dot Plot (December 2026)",
         "impact": "HIGH",
-        "days_until": 12
+        "days_until": 7
       },
       {
         "date": "2026-12-11",
         "event": "Consumer Price Index (November 2026) — CPI",
         "impact": "HIGH",
-        "days_until": 14
+        "days_until": 9
       },
       {
         "date": "2026-12-15",
         "event": "China Industrial Production + Retail Sales (November 2026)",
         "impact": "MEDIUM",
-        "days_until": 18
+        "days_until": 13
+      },
+      {
+        "date": "2026-12-17",
+        "event": "ECB Governing Council Monetary Policy Meeting (December 2026)",
+        "impact": "MEDIUM",
+        "days_until": 15
       }
     ],
     "calendar_monthly": [
-      {
-        "date": "2026-11-02",
-        "event": "ISM Manufacturing PMI (October 2026)",
-        "type": "ISM_MFG",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-11-06",
-        "event": "Employment Situation (October 2026) — NFP",
-        "type": "NFP",
-        "impact": "HIGH"
-      },
-      {
-        "date": "2026-11-12",
-        "event": "Consumer Price Index (October 2026) — CPI",
-        "type": "CPI",
-        "impact": "HIGH"
-      },
-      {
-        "date": "2026-11-16",
-        "event": "China Industrial Production + Retail Sales (October 2026)",
-        "type": "CHINA_DATA",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-11-20",
-        "event": "PBoC Loan Prime Rate Announcement (November 2026)",
-        "type": "PBOC",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-11-20",
-        "event": "Monthly Options Expiry",
-        "type": "OPEX",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-11-25",
-        "event": "GDP Second Estimate Q3 2026",
-        "type": "GDP",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-11-25",
-        "event": "PCE Price Index (October 2026) — Personal Income & Outlays",
-        "type": "PCE",
-        "impact": "HIGH"
-      },
       {
         "date": "2026-12-01",
         "event": "ISM Manufacturing PMI (November 2026)",
@@ -4679,22 +4634,70 @@
         "event": "Employment Situation (November 2026) — NFP",
         "type": "NFP",
         "impact": "HIGH"
+      },
+      {
+        "date": "2026-12-09",
+        "event": "FOMC Rate Decision + SEP/Dot Plot (December 2026)",
+        "type": "FOMC",
+        "impact": "HIGH"
+      },
+      {
+        "date": "2026-12-11",
+        "event": "Consumer Price Index (November 2026) — CPI",
+        "type": "CPI",
+        "impact": "HIGH"
+      },
+      {
+        "date": "2026-12-15",
+        "event": "China Industrial Production + Retail Sales (November 2026)",
+        "type": "CHINA_DATA",
+        "impact": "MEDIUM"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "ECB Governing Council Monetary Policy Meeting (December 2026)",
+        "type": "ECB",
+        "impact": "MEDIUM"
+      },
+      {
+        "date": "2026-12-18",
+        "event": "Bank of Japan Monetary Policy Meeting Decision (December 2026)",
+        "type": "BOJ",
+        "impact": "MEDIUM"
+      },
+      {
+        "date": "2026-12-18",
+        "event": "Quad Witching",
+        "type": "OPEX",
+        "impact": "HIGH"
+      },
+      {
+        "date": "2026-12-21",
+        "event": "PBoC Loan Prime Rate Announcement (December 2026)",
+        "type": "PBOC",
+        "impact": "MEDIUM"
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP Third Estimate Q3 2026",
+        "type": "GDP",
+        "impact": "MEDIUM"
       }
     ],
-    "briefing_text": "=== EXECUTION ASSESSMENT: CAUTION (Score: 5/18) ===\n\nCONFIRMING (17):\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT XLP bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (6):\n  • amihud: ILLIQUID: Wert: 99.58 — Liquiditäts-Risiko\n  • COMMODITY_VS_COPPER: V16 hat 36% Commodity-Exposure aber Copper SMA50 Falling\n  • EQUITY_TREND_DIVERGENCE: V16 hat 35% Equity aber SPY SMA50 Falling\n  • GOLD_REAL_YIELD_DIVERGENCE: V16 hat 16% Gold aber Real Yields Rising — Gegenwind\n  • GEX negativ ($-0.11B) — SLIGHTLY_NEGATIVE: Dealer-Hedging verstärkt Moves — erhöhte Volatilität\n\nNETTO: 17 Confirming vs 6 Conflicting.\n\nEMPFEHLUNG: Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.\n\n(Fallback-Text — LLM nicht verfügbar)",
+    "briefing_text": "=== EXECUTION ASSESSMENT: WAIT (Score: 8/18) ===\n\nCONFIRMING (15):\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT XLP bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (10):\n  • Employment Situation (November 2026) — NFP in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • amihud: ILLIQUID: Wert: 99.15 — Liquiditäts-Risiko\n  • sofr_ffr: ELEVATED: Wert: 14.0 — Liquiditäts-Risiko\n  • vix_term: FLAT: Wert: 0.9269 — Liquiditäts-Risiko\n  • GOLD_POSITION_VS_DXY: V16 hat 16% Gold/Silber aber DXY steigt +2.9%\n\nNETTO: 15 Confirming vs 10 Conflicting.\n\nEMPFEHLUNG: Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.\n\n(Fallback-Text — LLM nicht verfügbar)",
     "would_change_my_mind": {
       "execute_if": [],
       "hold_if": []
     }
   },
   "rotation": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "status": "ALIGNED",
     "mode": "STABLE",
     "total_absolute_delta_pp": 0.0,
     "material_shifts_count": 0,
-    "days_since_material_rotation": 3,
-    "days_since_state_change": 3,
+    "days_since_material_rotation": 8,
+    "days_since_state_change": 8,
     "trigger": {
       "type": "NONE",
       "label": "Keine materielle Rotation",
@@ -4824,7 +4827,6 @@
     "sparkline_data": {
       "BOND": {
         "dates": [
-          "2026-10-19",
           "2026-10-20",
           "2026-10-21",
           "2026-10-22",
@@ -4853,10 +4855,10 @@
           "2026-11-24",
           "2026-11-25",
           "2026-11-26",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-02"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -4885,12 +4887,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "COMMOD": {
         "dates": [
-          "2026-10-19",
           "2026-10-20",
           "2026-10-21",
           "2026-10-22",
@@ -4919,7 +4921,8 @@
           "2026-11-24",
           "2026-11-25",
           "2026-11-26",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-02"
         ],
         "values": [
           0.1976,
@@ -4946,8 +4949,8 @@
           0.1976,
           0.1976,
           0.1976,
-          0.1976,
           0.0,
+          0.1976,
           0.1976,
           0.1976,
           0.1976,
@@ -4956,7 +4959,6 @@
       },
       "CREDIT": {
         "dates": [
-          "2026-10-19",
           "2026-10-20",
           "2026-10-21",
           "2026-10-22",
@@ -4985,7 +4987,8 @@
           "2026-11-24",
           "2026-11-25",
           "2026-11-26",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-02"
         ],
         "values": [
           0.2972,
@@ -5012,8 +5015,8 @@
           0.2972,
           0.2972,
           0.2972,
-          0.2972,
           0.0,
+          0.2972,
           0.2972,
           0.2972,
           0.2972,
@@ -5022,7 +5025,6 @@
       },
       "CRYPTO": {
         "dates": [
-          "2026-10-19",
           "2026-10-20",
           "2026-10-21",
           "2026-10-22",
@@ -5051,10 +5053,10 @@
           "2026-11-24",
           "2026-11-25",
           "2026-11-26",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-02"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -5083,12 +5085,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "EQ_DEFN": {
         "dates": [
-          "2026-10-19",
           "2026-10-20",
           "2026-10-21",
           "2026-10-22",
@@ -5117,10 +5119,10 @@
           "2026-11-24",
           "2026-11-25",
           "2026-11-26",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-02"
         ],
         "values": [
-          0.3455,
           0.3455,
           0.3455,
           0.3455,
@@ -5149,12 +5151,12 @@
           0.3455,
           0.3455,
           0.3455,
+          0.3455,
           0.3455
         ]
       },
       "PM": {
         "dates": [
-          "2026-10-19",
           "2026-10-20",
           "2026-10-21",
           "2026-10-22",
@@ -5183,7 +5185,8 @@
           "2026-11-24",
           "2026-11-25",
           "2026-11-26",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-02"
         ],
         "values": [
           0.1596,
@@ -5210,8 +5213,8 @@
           0.1596,
           0.1596,
           0.1596,
-          0.1596,
           0.1709,
+          0.1596,
           0.1596,
           0.1596,
           0.1596,
@@ -5373,7 +5376,7 @@
     ],
     "comparison_snapshots": {
       "1d": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -5389,7 +5392,7 @@
         }
       },
       "1w": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -5405,7 +5408,7 @@
         }
       },
       "1m": {
-        "date": "2026-10-28",
+        "date": "2026-11-02",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -5421,7 +5424,7 @@
         }
       },
       "3m": {
-        "date": "2026-08-28",
+        "date": "2026-09-03",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -5437,21 +5440,37 @@
         }
       },
       "6m": {
-        "date": "2026-06-01",
+        "date": "2026-06-05",
         "weights": {
-          "GLD": 0.2286,
-          "SLV": 0.1136,
-          "TLT": 0.2806,
-          "TIP": 0.1231,
-          "DBC": 0.2541
+          "GLD": 0.1596,
+          "XLP": 0.1651,
+          "XLU": 0.1804,
+          "HYG": 0.2972,
+          "DBC": 0.1976
         },
         "cluster_weights": {
-          "PM": 0.3422,
-          "BOND": 0.4037,
-          "COMMOD": 0.2541
+          "PM": 0.1596,
+          "EQ_DEFN": 0.3455,
+          "CREDIT": 0.2972,
+          "COMMOD": 0.1976
         }
       },
-      "9m": null,
+      "9m": {
+        "date": "2026-03-09",
+        "weights": {
+          "GLD": 0.1802,
+          "XLP": 0.1493,
+          "XLU": 0.1796,
+          "HYG": 0.2726,
+          "DBC": 0.2183
+        },
+        "cluster_weights": {
+          "PM": 0.1802,
+          "EQ_DEFN": 0.3289,
+          "CREDIT": 0.2726,
+          "COMMOD": 0.2183
+        }
+      },
       "1y": null
     }
   },
