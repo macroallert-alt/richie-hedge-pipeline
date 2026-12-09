@@ -370,7 +370,8 @@
       "EQ_DEFN": 0.3456,
       "EQ_GROW": 0.0,
       "EQ_INTL": 0.0,
-      "BOND": 0.2972,
+      "BOND": 0.0,
+      "CREDIT": 0.2972,
       "COMMOD": 0.1976,
       "CRYPTO": 0.0
     },
@@ -2918,7 +2919,7 @@
     "errors": []
   },
   "execution": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "execution_level": "WAIT",
     "total_score": 8,
     "max_score": 18,
@@ -2965,18 +2966,19 @@
     ],
     "top_conflicting": [
       "FOMC Rate Decision + SEP/Dot Plot (December 2026) in 48h — HIGH-Impact Event kann Richtung und Liquidität verändern",
-      "Convergence Week aktiv — Mehrere HIGH Events: FOMC Rate Decision + SEP/Dot Plot (December 2026), Consumer Price Index (November 2026) — CPI, Quad Witching",
-      "amihud: ILLIQUID — Wert: 93.25 — Liquiditäts-Risiko"
+      "Consumer Price Index (November 2026) — CPI in 48h — HIGH-Impact Event kann Richtung und Liquidität verändern",
+      "Convergence Week aktiv — Mehrere HIGH Events: FOMC Rate Decision + SEP/Dot Plot (December 2026), Consumer Price Index (November 2026) — CPI, Quad Witching"
     ],
     "recommendation_action": "WAIT_FOR_CLARITY",
     "recommendation_short": "Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.",
     "specific_actions": [],
     "event_window": {
-      "next_48h_count": 1,
+      "next_48h_count": 2,
       "next_48h_events": [
-        "FOMC Rate Decision + SEP/Dot Plot (December 2026) (24h)"
+        "FOMC Rate Decision + SEP/Dot Plot (December 2026) (0h)",
+        "Consumer Price Index (November 2026) — CPI (48h)"
       ],
-      "next_14d_count": 7,
+      "next_14d_count": 9,
       "convergence_week": true,
       "event_density_label": "HIGH"
     },
@@ -2985,31 +2987,31 @@
         "date": "2026-12-09",
         "event": "FOMC Rate Decision + SEP/Dot Plot (December 2026)",
         "impact": "HIGH",
-        "hours_until": 24
+        "hours_until": 0
       },
       {
         "date": "2026-12-11",
         "event": "Consumer Price Index (November 2026) — CPI",
         "impact": "HIGH",
-        "days_until": 3
+        "hours_until": 48
       },
       {
         "date": "2026-12-15",
         "event": "China Industrial Production + Retail Sales (November 2026)",
         "impact": "MEDIUM",
-        "days_until": 7
+        "days_until": 6
       },
       {
         "date": "2026-12-17",
         "event": "ECB Governing Council Monetary Policy Meeting (December 2026)",
         "impact": "MEDIUM",
-        "days_until": 9
+        "days_until": 8
       },
       {
         "date": "2026-12-18",
         "event": "Bank of Japan Monetary Policy Meeting Decision (December 2026)",
         "impact": "MEDIUM",
-        "days_until": 10
+        "days_until": 9
       }
     ],
     "calendar_monthly": [
@@ -3074,20 +3076,20 @@
         "impact": "MEDIUM"
       }
     ],
-    "briefing_text": "=== EXECUTION ASSESSMENT: WAIT (Score: 8/18) ===\n\nCONFIRMING (18):\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT XLP bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (8):\n  • FOMC Rate Decision + SEP/Dot Plot (December 2026) in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • Convergence Week aktiv: Mehrere HIGH Events: FOMC Rate Decision + SEP/Dot Plot (December 2026), Consumer Price Index (November 2026) — CPI, Quad Witching\n  • amihud: ILLIQUID: Wert: 93.25 — Liquiditäts-Risiko\n  • GOLD_POSITION_VS_DXY: V16 hat 16% Gold/Silber aber DXY steigt +2.3%\n  • COMMODITY_VS_COPPER: V16 hat 36% Commodity-Exposure aber Copper SMA50 Falling\n\nNETTO: 18 Confirming vs 8 Conflicting.\n\nEMPFEHLUNG: Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.\n\n(Fallback-Text — LLM nicht verfügbar)",
+    "briefing_text": "=== EXECUTION ASSESSMENT: WAIT (Score: 8/18) ===\n\nCONFIRMING (18):\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT XLP bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (8):\n  • FOMC Rate Decision + SEP/Dot Plot (December 2026) in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • Consumer Price Index (November 2026) — CPI in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • Convergence Week aktiv: Mehrere HIGH Events: FOMC Rate Decision + SEP/Dot Plot (December 2026), Consumer Price Index (November 2026) — CPI, Quad Witching\n  • amihud: ILLIQUID: Wert: 95.78 — Liquiditäts-Risiko\n  • GOLD_POSITION_VS_DXY: V16 hat 16% Gold/Silber aber DXY steigt +3.0%\n\nNETTO: 18 Confirming vs 8 Conflicting.\n\nEMPFEHLUNG: Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.\n\n(Fallback-Text — LLM nicht verfügbar)",
     "would_change_my_mind": {
       "execute_if": [],
       "hold_if": []
     }
   },
   "rotation": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "status": "ALIGNED",
     "mode": "STABLE",
     "total_absolute_delta_pp": 0.0,
     "material_shifts_count": 0,
-    "days_since_material_rotation": 14,
-    "days_since_state_change": 14,
+    "days_since_material_rotation": 15,
+    "days_since_state_change": 15,
     "trigger": {
       "type": "NONE",
       "label": "Keine materielle Rotation",
@@ -3217,7 +3219,6 @@
     "sparkline_data": {
       "BOND": {
         "dates": [
-          "2026-10-26",
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
@@ -3246,10 +3247,10 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3278,12 +3279,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "COMMOD": {
         "dates": [
-          "2026-10-26",
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
@@ -3312,7 +3313,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "values": [
           0.1976,
@@ -3334,8 +3336,8 @@
           0.1976,
           0.1976,
           0.1976,
-          0.1976,
           0.0,
+          0.1976,
           0.1976,
           0.1976,
           0.1976,
@@ -3349,7 +3351,6 @@
       },
       "CREDIT": {
         "dates": [
-          "2026-10-26",
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
@@ -3378,7 +3379,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "values": [
           0.2972,
@@ -3400,8 +3402,8 @@
           0.2972,
           0.2972,
           0.2972,
-          0.2972,
           0.0,
+          0.2972,
           0.2972,
           0.2972,
           0.2972,
@@ -3415,7 +3417,6 @@
       },
       "CRYPTO": {
         "dates": [
-          "2026-10-26",
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
@@ -3444,10 +3445,10 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3476,12 +3477,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "EQ_DEFN": {
         "dates": [
-          "2026-10-26",
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
@@ -3510,10 +3511,10 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "values": [
-          0.3455,
           0.3455,
           0.3455,
           0.3455,
@@ -3542,12 +3543,12 @@
           0.3455,
           0.3455,
           0.3455,
+          0.3455,
           0.3455
         ]
       },
       "PM": {
         "dates": [
-          "2026-10-26",
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
@@ -3576,7 +3577,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "values": [
           0.1596,
@@ -3598,8 +3600,8 @@
           0.1596,
           0.1596,
           0.1596,
-          0.1596,
           0.1709,
+          0.1596,
           0.1596,
           0.1596,
           0.1596,
@@ -3766,7 +3768,7 @@
     ],
     "comparison_snapshots": {
       "1d": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3814,7 +3816,7 @@
         }
       },
       "3m": {
-        "date": "2026-09-09",
+        "date": "2026-09-10",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3830,7 +3832,7 @@
         }
       },
       "6m": {
-        "date": "2026-06-11",
+        "date": "2026-06-12",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
