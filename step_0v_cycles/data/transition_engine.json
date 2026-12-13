@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-06T09:42:12.319761+00:00",
+ "computed_at": "2026-12-13T15:16:49.758111+00:00",
  "engine_version": "1.1",
  "transition_matrices": {
   "LIQUIDITY": {
@@ -301,29 +301,29 @@
        1,
        3,
        1,
-       1
+       2
       ]
      },
      "transitions_to": {
       "RECOVERY": {
        "count": 7,
-       "probability": 0.269
+       "probability": 0.28
       },
       "DETERIORATION": {
        "count": 4,
-       "probability": 0.154
+       "probability": 0.16
       },
       "LATE_EXPANSION": {
-       "count": 15,
-       "probability": 0.577
+       "count": 14,
+       "probability": 0.56
       }
      }
     },
     "LATE_EXPANSION": {
-     "n_occurrences": 15,
+     "n_occurrences": 14,
      "duration_months": {
       "median": 1,
-      "mean": 1.5,
+      "mean": 1.6,
       "min": 1,
       "max": 4,
       "std": 0.9,
@@ -341,8 +341,7 @@
        3,
        2,
        1,
-       2,
-       1
+       2
       ]
      },
      "transitions_to": {
@@ -432,15 +431,15 @@
      }
     }
    },
-   "total_transitions": 93
+   "total_transitions": 92
   },
   "COMMODITY": {
    "phases": {
     "BEAR": {
-     "n_occurrences": 24,
+     "n_occurrences": 25,
      "duration_months": {
       "median": 3,
-      "mean": 3.5,
+      "mean": 3.4,
       "min": 1,
       "max": 9,
       "std": 2.4,
@@ -468,7 +467,8 @@
        6,
        4,
        5,
-       2
+       2,
+       1
       ]
      },
      "transitions_to": {
@@ -578,7 +578,7 @@
      "n_occurrences": 24,
      "duration_months": {
       "median": 3,
-      "mean": 2.6,
+      "mean": 2.5,
       "min": 1,
       "max": 11,
       "std": 2.1,
@@ -606,26 +606,26 @@
        1,
        4,
        3,
-       2
+       1
       ]
      },
      "transitions_to": {
       "EARLY_BULL": {
        "count": 1,
-       "probability": 0.043
+       "probability": 0.042
       },
       "EUPHORIA": {
        "count": 13,
-       "probability": 0.565
+       "probability": 0.542
       },
       "BEAR": {
-       "count": 9,
-       "probability": 0.391
+       "count": 10,
+       "probability": 0.417
       }
      }
     }
    },
-   "total_transitions": 83
+   "total_transitions": 84
   },
   "CHINA_CREDIT": {
    "phases": {
@@ -866,7 +866,7 @@
        1,
        3,
        1,
-       3
+       4
       ]
      },
      "transitions_to": {
@@ -1160,10 +1160,10 @@
      "n_occurrences": 10,
      "duration_months": {
       "median": 11,
-      "mean": 19.7,
+      "mean": 19.6,
       "min": 1,
       "max": 62,
-      "std": 20.5,
+      "std": 20.6,
       "all_durations": [
        1,
        31,
@@ -1174,24 +1174,24 @@
        37,
        42,
        3,
-       4
+       3
       ]
      },
      "transitions_to": {
       "NEUTRAL": {
-       "count": 9,
+       "count": 10,
        "probability": 1.0
       }
      }
     },
     "NEUTRAL": {
-     "n_occurrences": 15,
+     "n_occurrences": 16,
      "duration_months": {
       "median": 3,
-      "mean": 4.9,
+      "mean": 4.7,
       "min": 1,
       "max": 17,
-      "std": 4.6,
+      "std": 4.5,
       "all_durations": [
        5,
        1,
@@ -1207,6 +1207,7 @@
        3,
        2,
        17,
+       1,
        1
       ]
      },
@@ -1245,7 +1246,7 @@
      }
     }
    },
-   "total_transitions": 29
+   "total_transitions": 30
   },
   "EARNINGS": {
    "phases": {
@@ -1769,46 +1770,50 @@
    }
   },
   "CREDIT": {
-   "current_phase": "LATE_EXPANSION",
-   "current_duration_months": 0,
-   "median_duration": 1,
-   "phase_position_pct": 0,
-   "remaining_median": 1,
-   "remaining_p25": 1,
-   "remaining_p75": 2,
-   "status": "EARLY_PHASE",
+   "current_phase": "EXPANSION",
+   "current_duration_months": 1,
+   "median_duration": 2,
+   "phase_position_pct": 50,
+   "remaining_median": 3,
+   "remaining_p25": 2,
+   "remaining_p75": 4,
+   "status": "MID_PHASE",
    "transitions_ahead": {
-    "EXPANSION": {
-     "count": 13,
-     "probability": 0.929
+    "RECOVERY": {
+     "count": 7,
+     "probability": 0.28
     },
     "DETERIORATION": {
-     "count": 1,
-     "probability": 0.071
+     "count": 4,
+     "probability": 0.16
+    },
+    "LATE_EXPANSION": {
+     "count": 14,
+     "probability": 0.56
     }
    }
   },
   "COMMODITY": {
-   "current_phase": "MID_BULL",
-   "current_duration_months": 1,
+   "current_phase": "BEAR",
+   "current_duration_months": 0,
    "median_duration": 3,
-   "phase_position_pct": 33,
-   "remaining_median": 2,
-   "remaining_p25": 2,
-   "remaining_p75": 3,
+   "phase_position_pct": 0,
+   "remaining_median": 3,
+   "remaining_p25": 1,
+   "remaining_p75": 5,
    "status": "EARLY_PHASE",
    "transitions_ahead": {
+    "MID_BULL": {
+     "count": 8,
+     "probability": 0.333
+    },
     "EARLY_BULL": {
-     "count": 1,
-     "probability": 0.043
+     "count": 14,
+     "probability": 0.583
     },
     "EUPHORIA": {
-     "count": 13,
-     "probability": 0.565
-    },
-    "BEAR": {
-     "count": 9,
-     "probability": 0.391
+     "count": 2,
+     "probability": 0.083
     }
    }
   },
@@ -1838,7 +1843,7 @@
    "median_duration": 3,
    "phase_position_pct": 100,
    "remaining_median": 4,
-   "remaining_p25": 2,
+   "remaining_p25": 1,
    "remaining_p75": 5,
    "status": "EXTENDED",
    "transitions_ahead": {
@@ -1877,18 +1882,22 @@
    }
   },
   "FED_RATES": {
-   "current_phase": "EASING",
-   "current_duration_months": 4,
-   "median_duration": 11,
-   "phase_position_pct": 36,
-   "remaining_median": 33,
-   "remaining_p25": 27,
-   "remaining_p75": 38,
+   "current_phase": "NEUTRAL",
+   "current_duration_months": 1,
+   "median_duration": 3,
+   "phase_position_pct": 33,
+   "remaining_median": 4,
+   "remaining_p25": 2,
+   "remaining_p75": 9,
    "status": "EARLY_PHASE",
    "transitions_ahead": {
-    "NEUTRAL": {
-     "count": 9,
-     "probability": 1.0
+    "EASING": {
+     "count": 10,
+     "probability": 0.667
+    },
+    "RESTRICTIVE": {
+     "count": 5,
+     "probability": 0.333
     }
    }
   },
@@ -5534,7 +5543,7 @@
   "interpretation": "Breiter Konsens bearish. Maximale Vorsicht. Crash-Risiko erhoeht."
  },
  "overall_assessment": {
-  "n_significant_returns": 2534,
+  "n_significant_returns": 2535,
   "n_total_returns": 7663,
   "pct_significant": 33.1,
   "cascade_severity": "CRISIS",
@@ -5547,11 +5556,5 @@
   ],
   "late_cycles": [],
   "verdict": "WARNING — Cascade Speed CRISIS. 5 cycles transitioning. Defensive positioning recommended. WATCH: DOLLAR, BUSINESS, EARNINGS, TRADE extended beyond median duration."
- },
- "cycle_narrative": {
-  "generated_at": "2026-12-06T09:42:30.728280+00:00",
-  "model": "claude-sonnet-4-6",
-  "text": "**BALDUR CREEK CAPITAL — WÖCHENTLICHE ZYKLEN-ANALYSE | 06. DEZEMBER 2026**\n\nDie Zyklen-Engine sendet ein klares Warnsignal: Cascade Speed 0.833 liegt im CRISIS-Bereich, 5 Transitionen in 6 Monaten. Der Confirmation Score von -5 (1 bullish, 6 bearish, 2 neutral) zeigt eine breite Verschlechterung. Positiv konterkariert wird das durch den V16-State LATE_EXPANSION, dessen Transition-Wahrscheinlichkeit mit 94.3% auf Growth deutet — ein echter Widerspruch, den wir nicht wegretuschieren.\n\nDOLLAR, BUSINESS, EARNINGS und TRADE stehen alle bei 100%+ ihrer medianen Zyklusdauer — klassische Überdehnung. CREDIT nähert sich mit ~1 Monat Restlaufzeit einem Turning Point, CHINA_CREDIT ebenfalls auf PEAK mit ~1 Monat. Diese beiden sind die unmittelbarsten Risikokatalysatoren. Positiv: FED_RATES bleibt im EASING mit ~33 Monaten Restlaufzeit und liefert strukturelle Unterstützung. LIQUIDITY und COMMODITY sind noch früh in ihrer Phase (~3 bzw. ~2 Monate), dämpfen akut den Abwärtsdruck.\n\nDie historischen Analogien sind heterogen und daher mit Vorsicht zu gewichten: 2008-08 (Sim=0.528) impliziert SPY -58%, 2009-01 (Sim=0.528) dagegen SPY +21% — identische Similarity-Scores, entgegengesetzte Outcomes. Das ist kein Fehler, sondern das eigentliche Signal: Wir stehen an einer echten Bifurkation. Crash-Daten für den aktuellen State fehlen (n=?). Eskalation droht, wenn CREDIT kippt und CHINA_CREDIT gleichzeitig dreht — das wäre der Domino-Moment für Risk-Off.\n\nPositionierung: Defensiv, aber nicht maximal short. GLD bevorzugt — beide Analogien zeigen positive GLD-Returns, FED_RATES-Easing stützt. TLT selektiv long bei CREDIT-Transition. SPY-Exposure reduzieren, nicht eliminieren — der Growth-Pfad mit 94.3% ist real. DOLLAR-Stärke (EXTENDED, ~4 Mo) spricht gegen EM-Exposure. Kurzfristig: Volatilität kaufen als Hedge auf den Bifurkations-Ausgang. Die Datenlage erlaubt keine klare Richtungswette — nur asymmetrische Absicherung ist rational.",
-  "word_count": 255
  }
 }
