@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
-  "run_timestamp": "2026-12-16T01:51:10Z",
+  "run_timestamp": "2026-12-16T16:36:24Z",
   "execution_path": "FULL_PATH",
-  "portfolio_status": "YELLOW",
-  "portfolio_status_reason": "1 WARNING(s). Review recommended.",
+  "portfolio_status": "RED",
+  "portfolio_status_reason": "1 CRITICAL alert(s). Immediate review recommended.",
   "alerts": [
     {
       "id": "RO-20261216-001",
-      "severity": "MONITOR",
+      "severity": "WARNING",
       "check_id": "EXP_SECTOR_CONCENTRATION",
       "message": "Effective Commodities Exposure 37.2% approaching warning level (35%).",
       "affected_positions": [],
@@ -17,7 +17,7 @@
       "threshold": 0.35,
       "recommendation": "No action required. Monitor for further increases.",
       "context": {
-        "fragility_state": "ELEVATED",
+        "fragility_state": "EXTREME",
         "event_in_48h": false,
         "next_event": null,
         "next_event_days": null,
@@ -26,14 +26,14 @@
         "dd_protect_active": false
       },
       "previous_severity": "MONITOR",
-      "trend": "STABLE",
-      "days_active": 3,
+      "trend": "ESCALATING",
+      "days_active": 4,
       "base_severity": "MONITOR",
-      "boost_applied": null
+      "boost_applied": "FRAGILITY_EXTREME"
     },
     {
       "id": "RO-20261216-002",
-      "severity": "WARNING",
+      "severity": "CRITICAL",
       "check_id": "EXP_SINGLE_NAME",
       "message": "Single position HYG (V16) at 28.8% exceeds 25%.",
       "affected_positions": [
@@ -47,7 +47,7 @@
       "threshold": 0.25,
       "recommendation": "",
       "context": {
-        "fragility_state": "ELEVATED",
+        "fragility_state": "EXTREME",
         "event_in_48h": false,
         "next_event": null,
         "next_event_days": null,
@@ -57,13 +57,13 @@
       },
       "previous_severity": "MONITOR",
       "trend": "ESCALATING",
-      "days_active": 3,
+      "days_active": 4,
       "base_severity": "WARNING",
-      "boost_applied": null
+      "boost_applied": "FRAGILITY_EXTREME"
     },
     {
       "id": "RO-20261216-003",
-      "severity": "MONITOR",
+      "severity": "WARNING",
       "check_id": "EXP_SINGLE_NAME",
       "message": "Single position DBC (V16) at 20.3% approaching limit.",
       "affected_positions": [
@@ -75,7 +75,7 @@
       "threshold": 0.2,
       "recommendation": "",
       "context": {
-        "fragility_state": "ELEVATED",
+        "fragility_state": "EXTREME",
         "event_in_48h": false,
         "next_event": null,
         "next_event_days": null,
@@ -84,10 +84,10 @@
         "dd_protect_active": false
       },
       "previous_severity": "MONITOR",
-      "trend": "STABLE",
-      "days_active": 3,
+      "trend": "ESCALATING",
+      "days_active": 4,
       "base_severity": "MONITOR",
-      "boost_applied": null
+      "boost_applied": "FRAGILITY_EXTREME"
     }
   ],
   "ongoing_conditions": [],
@@ -109,12 +109,12 @@
     "last_update": null,
     "severity_impact": "NONE"
   },
-  "risk_summary": "PORTFOLIO STATUS: YELLOW. 1 WARNING \u2191, 2 MONITOR.\nSensitivity: not available (V1).\nWARNING\u2191: Single position HYG (V16) at 28.8% exceeds 25%.\nMONITOR\u2192: Effective Commodities Exposure 37.2% approaching warning level (35%).\nMONITOR\u2192: Single position DBC (V16) at 20.3% approaching limit.",
+  "risk_summary": "PORTFOLIO STATUS: RED. 1 CRITICAL \u2191, 2 WARNING \u2191.\nSensitivity: not available (V1).\nCRITICAL\u2191: Single position HYG (V16) at 28.8% exceeds 25%.\nWARNING\u2191: Effective Commodities Exposure 37.2% approaching warning level (35%).\nWARNING\u2191: Single position DBC (V16) at 20.3% approaching limit.",
   "metadata": {
     "execution_path": "FULL_PATH",
     "checks_run": 6,
     "checks_skipped": 0,
-    "execution_time_ms": 17,
+    "execution_time_ms": 15,
     "config_version": "1.0.0",
     "fast_path_taken": false,
     "signal_generator_available": false,
@@ -122,7 +122,7 @@
     "input_errors": [],
     "v16_state": "Risk-On",
     "router_state": "US_DOMESTIC",
-    "fragility_state": "ELEVATED",
+    "fragility_state": "EXTREME",
     "alerts_count": 3,
     "ongoing_conditions_count": 0,
     "dod_checklist": {
