@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "run_timestamp": "2026-12-16T01:50:49.829254Z",
+  "run_timestamp": "2026-12-16T16:36:01.808539Z",
   "execution_path": "FULL_PATH",
   "v16_trades": {
     "source": "V16_PRODUCTION",
@@ -164,7 +164,7 @@
         "composite": 0.0,
         "individual": {
           "china_credit_impulse": 0.0,
-          "fxi_spy_3m_relative": 0.9798,
+          "fxi_spy_3m_relative": 0.9933,
           "cny_stable": 1.0,
           "v16_regime_allowed": 1.0
         },
@@ -210,9 +210,9 @@
     "emergency": null,
     "crisis_override": false,
     "crisis_recommendation": null,
-    "fragility_state_used": "ELEVATED",
+    "fragility_state_used": "EXTREME",
     "thresholds_adjusted": true,
-    "threshold_adjustment_note": "EM_BROAD: DXY threshold -3% (statt -5%), VWO/SPY threshold +5% (statt +10%)"
+    "threshold_adjustment_note": "EM_BROAD: DXY threshold -3%, VWO/SPY +5%. EXTREME minimum international 5% empfohlen."
   },
   "perm_opt": {
     "status": "UNAVAILABLE",
@@ -353,15 +353,6 @@
       "commodity_super": 1.0
     },
     "history_30d": [
-      {
-        "date": "2026-10-30",
-        "state": "US_DOMESTIC",
-        "proximity": {
-          "em_broad": 0.1655,
-          "china_stimulus": 0.0,
-          "commodity_super": 0.0
-        }
-      },
       {
         "date": "2026-11-02",
         "state": "US_DOMESTIC",
@@ -622,6 +613,15 @@
           "china_stimulus": 0.0,
           "commodity_super": 1.0
         }
+      },
+      {
+        "date": "2026-12-16",
+        "state": "US_DOMESTIC",
+        "proximity": {
+          "em_broad": 0.0,
+          "china_stimulus": 0.0,
+          "commodity_super": 1.0
+        }
       }
     ]
   },
@@ -679,7 +679,7 @@
   ],
   "context": {
     "system_regime": "SELECTIVE",
-    "fragility_state": "ELEVATED",
+    "fragility_state": "EXTREME",
     "layer_summary": {
       "Global Liquidity Cycle (L1)": {
         "score": 6,
@@ -698,15 +698,15 @@
         "limiting_factor": "data_clarity"
       },
       "Earnings & Fundamentals (L3)": {
-        "score": -2,
-        "regime": "MIXED",
+        "score": -3,
+        "regime": "DETERIORATING",
         "direction": "STABLE",
         "velocity": "STEADY",
         "conviction": "LOW",
         "limiting_factor": "regime_duration"
       },
       "Cross-Border Flows & FX (L4)": {
-        "score": 0,
+        "score": -1,
         "regime": "STABLE",
         "direction": "STABLE",
         "velocity": "STEADY",
