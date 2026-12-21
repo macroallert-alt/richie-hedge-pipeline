@@ -371,6 +371,7 @@
       "EQ_GROW": 0.0,
       "EQ_INTL": 0.0,
       "BOND": 0.4037,
+      "CREDIT": 0.0,
       "COMMOD": 0.2541,
       "CRYPTO": 0.0
     },
@@ -2818,16 +2819,16 @@
     "errors": []
   },
   "execution": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "execution_level": "WAIT",
-    "total_score": 9,
+    "total_score": 8,
     "max_score": 18,
     "veto_applied": false,
     "dimensions": {
       "event_risk": {
-        "score": 3,
+        "score": 2,
         "max": 3,
-        "label": "Quad Witching"
+        "label": "PCE Price Index (November 2026) — Personal Income & Outlays"
       },
       "positioning_conflict": {
         "score": 0,
@@ -2837,7 +2838,7 @@
       "liquidity_risk": {
         "score": 3,
         "max": 3,
-        "label": "amihud: ILLIQUID, vix_term: FLAT"
+        "label": "amihud: ILLIQUID, vix_term: BACKWARDATION"
       },
       "cross_asset_confirmation": {
         "score": 2,
@@ -2856,7 +2857,7 @@
       }
     },
     "confirming_count": 16,
-    "conflicting_count": 9,
+    "conflicting_count": 7,
     "net_assessment": "STRONGLY_CONFIRMING",
     "top_confirming": [
       "COT TLT bestätigt — COT_TREASURY_COMM_NET = 22.2% — kein Conflict",
@@ -2864,53 +2865,42 @@
       "COT GLD bestätigt — COT_GOLD_COMM_NET = 0.0% — kein Conflict"
     ],
     "top_conflicting": [
-      "Quad Witching in 48h — HIGH-Impact Event kann Richtung und Liquidität verändern",
-      "Convergence Week aktiv — Mehrere HIGH Events: Quad Witching, PCE Price Index (November 2026) — Personal Income & Outlays",
-      "amihud: ILLIQUID — Wert: 98.73 — Liquiditäts-Risiko"
+      "PCE Price Index (November 2026) — Personal Income & Outlays in 48h — HIGH-Impact Event kann Richtung und Liquidität verändern",
+      "amihud: ILLIQUID — Wert: 97.03 — Liquiditäts-Risiko",
+      "vix_term: BACKWARDATION — Wert: 0.8571 — Liquiditäts-Risiko"
     ],
     "recommendation_action": "WAIT_FOR_CLARITY",
     "recommendation_short": "Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.",
     "specific_actions": [],
     "event_window": {
-      "next_48h_count": 2,
+      "next_48h_count": 3,
       "next_48h_events": [
-        "Bank of Japan Monetary Policy Meeting Decision (December 2026) (0h)",
-        "Quad Witching (0h)"
+        "PBoC Loan Prime Rate Announcement (December 2026) (0h)",
+        "GDP Third Estimate Q3 2026 (48h)",
+        "PCE Price Index (November 2026) — Personal Income & Outlays (48h)"
       ],
-      "next_14d_count": 5,
-      "convergence_week": true,
-      "event_density_label": "HIGH"
+      "next_14d_count": 3,
+      "convergence_week": false,
+      "event_density_label": "ELEVATED"
     },
     "calendar_upcoming": [
-      {
-        "date": "2026-12-18",
-        "event": "Bank of Japan Monetary Policy Meeting Decision (December 2026)",
-        "impact": "MEDIUM",
-        "hours_until": 0
-      },
-      {
-        "date": "2026-12-18",
-        "event": "Quad Witching",
-        "impact": "HIGH",
-        "hours_until": 0
-      },
       {
         "date": "2026-12-21",
         "event": "PBoC Loan Prime Rate Announcement (December 2026)",
         "impact": "MEDIUM",
-        "days_until": 3
+        "hours_until": 0
       },
       {
         "date": "2026-12-23",
         "event": "GDP Third Estimate Q3 2026",
         "impact": "MEDIUM",
-        "days_until": 5
+        "hours_until": 48
       },
       {
         "date": "2026-12-23",
         "event": "PCE Price Index (November 2026) — Personal Income & Outlays",
         "impact": "HIGH",
-        "days_until": 5
+        "hours_until": 48
       }
     ],
     "calendar_monthly": [
@@ -2975,24 +2965,24 @@
         "impact": "MEDIUM"
       }
     ],
-    "briefing_text": "=== EXECUTION ASSESSMENT: WAIT (Score: 9/18) ===\n\nCONFIRMING (16):\n  • COT TLT bestätigt: COT_TREASURY_COMM_NET = 22.2% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT SLV bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • Fund Flows positiv (+0.16% AUM): Geld fließt in Aktien — bestätigt V16 Equity-Exposure\n\nCONFLICTING (9):\n  • Quad Witching in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • Convergence Week aktiv: Mehrere HIGH Events: Quad Witching, PCE Price Index (November 2026) — Personal Income & Outlays\n  • amihud: ILLIQUID: Wert: 98.73 — Liquiditäts-Risiko\n  • vix_term: FLAT: Wert: 0.9259 — Liquiditäts-Risiko\n  • GOLD_POSITION_VS_DXY: V16 hat 34% Gold/Silber aber DXY steigt +2.1%\n\nNETTO: 16 Confirming vs 9 Conflicting.\n\nEMPFEHLUNG: Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.\n\n(Fallback-Text — LLM nicht verfügbar)",
+    "briefing_text": "=== EXECUTION ASSESSMENT: WAIT (Score: 8/18) ===\n\nCONFIRMING (16):\n  • COT TLT bestätigt: COT_TREASURY_COMM_NET = 22.2% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT SLV bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • Fund Flows positiv (+0.16% AUM): Geld fließt in Aktien — bestätigt V16 Equity-Exposure\n\nCONFLICTING (7):\n  • PCE Price Index (November 2026) — Personal Income & Outlays in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • amihud: ILLIQUID: Wert: 97.03 — Liquiditäts-Risiko\n  • vix_term: BACKWARDATION: Wert: 0.8571 — Liquiditäts-Risiko\n  • GOLD_POSITION_VS_DXY: V16 hat 34% Gold/Silber aber DXY steigt +2.3%\n  • COMMODITY_VS_COPPER: V16 hat 60% Commodity-Exposure aber Copper SMA50 Falling\n\nNETTO: 16 Confirming vs 7 Conflicting.\n\nEMPFEHLUNG: Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.\n\n(Fallback-Text — LLM nicht verfügbar)",
     "would_change_my_mind": {
       "execute_if": [],
       "hold_if": []
     }
   },
   "rotation": {
-    "date": "2026-12-18",
-    "status": "BIG_ROTATION",
-    "mode": "STATE_TRANSITION",
-    "total_absolute_delta_pp": 128.6,
-    "material_shifts_count": 5,
-    "days_since_material_rotation": 0,
-    "days_since_state_change": 0,
+    "date": "2026-12-21",
+    "status": "ALIGNED",
+    "mode": "STABLE",
+    "total_absolute_delta_pp": 0.0,
+    "material_shifts_count": 0,
+    "days_since_material_rotation": 3,
+    "days_since_state_change": 3,
     "trigger": {
-      "type": "STATE_CHANGE",
-      "label": "State 3 → 7: SOFT_LANDING",
-      "detail": "Growth: NEUTRAL, Liquidity: TIGHTENING"
+      "type": "NONE",
+      "label": "Keine materielle Rotation",
+      "detail": null
     },
     "dd_protect": {
       "active": false,
@@ -3015,44 +3005,28 @@
     },
     "cluster_deltas": {
       "BOND": {
-        "delta_1d": 0.4037,
+        "delta_1d": 0.0,
         "delta_1w": 0.4037,
         "delta_1m": 0.4037,
         "delta_3m": 0.4037,
-        "materiality": "RED",
-        "direction": "RISING"
+        "materiality": "GREEN",
+        "direction": "STABLE"
       },
       "PM": {
-        "delta_1d": 0.1826,
+        "delta_1d": 0.0,
         "delta_1w": 0.1826,
         "delta_1m": 0.1826,
         "delta_3m": 0.1826,
-        "materiality": "RED",
-        "direction": "RISING"
+        "materiality": "GREEN",
+        "direction": "STABLE"
       },
       "COMMOD": {
-        "delta_1d": 0.0565,
+        "delta_1d": 0.0,
         "delta_1w": 0.0565,
         "delta_1m": 0.0565,
         "delta_3m": 0.0565,
-        "materiality": "ORANGE",
-        "direction": "RISING"
-      },
-      "EQ_DEFN": {
-        "delta_1d": -0.3455,
-        "delta_1w": null,
-        "delta_1m": null,
-        "delta_3m": null,
-        "materiality": "RED",
-        "direction": "FALLING"
-      },
-      "CREDIT": {
-        "delta_1d": -0.2972,
-        "delta_1w": null,
-        "delta_1m": null,
-        "delta_3m": null,
-        "materiality": "RED",
-        "direction": "FALLING"
+        "materiality": "GREEN",
+        "direction": "STABLE"
       }
     },
     "asset_details": {
@@ -3060,143 +3034,68 @@
         "weight": 0.2806,
         "cluster": "BOND",
         "cluster_name": "Government & IG Bonds",
-        "delta_1d": 0.2806,
+        "delta_1d": 0.0,
         "delta_1w": 0.2806,
         "delta_1m": 0.2806,
         "delta_3m": 0.2806,
-        "materiality": "RED",
-        "direction": "RISING",
-        "label": "NEW"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "DBC": {
         "weight": 0.2541,
         "cluster": "COMMOD",
         "cluster_name": "Commodities",
-        "delta_1d": 0.0565,
+        "delta_1d": 0.0,
         "delta_1w": 0.0565,
         "delta_1m": 0.0565,
         "delta_3m": 0.0565,
-        "materiality": "ORANGE",
-        "direction": "RISING",
-        "label": "SHIFT"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "GLD": {
         "weight": 0.2286,
         "cluster": "PM",
         "cluster_name": "Precious Metals",
-        "delta_1d": 0.069,
+        "delta_1d": 0.0,
         "delta_1w": 0.069,
         "delta_1m": 0.069,
         "delta_3m": 0.069,
-        "materiality": "ORANGE",
-        "direction": "RISING",
-        "label": "SHIFT"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "TIP": {
         "weight": 0.1231,
         "cluster": "BOND",
         "cluster_name": "Government & IG Bonds",
-        "delta_1d": 0.1231,
+        "delta_1d": 0.0,
         "delta_1w": 0.1231,
         "delta_1m": 0.1231,
         "delta_3m": 0.1231,
-        "materiality": "RED",
-        "direction": "RISING",
-        "label": "NEW"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "SLV": {
         "weight": 0.1136,
         "cluster": "PM",
         "cluster_name": "Precious Metals",
-        "delta_1d": 0.1136,
+        "delta_1d": 0.0,
         "delta_1w": 0.1136,
         "delta_1m": 0.1136,
         "delta_3m": 0.1136,
-        "materiality": "RED",
-        "direction": "RISING",
-        "label": "NEW"
-      },
-      "XLU": {
-        "weight": 0.0,
-        "cluster": "EQ_DEFN",
-        "cluster_name": "Defensive Equities",
-        "delta_1d": -0.1804,
-        "delta_1w": -0.1804,
-        "delta_1m": -0.1804,
-        "delta_3m": -0.1804,
-        "materiality": "RED",
-        "direction": "FALLING",
-        "label": "EXIT"
-      },
-      "HYG": {
-        "weight": 0.0,
-        "cluster": "CREDIT",
-        "cluster_name": "High Yield Credit",
-        "delta_1d": -0.2972,
-        "delta_1w": -0.2972,
-        "delta_1m": -0.2972,
-        "delta_3m": -0.2972,
-        "materiality": "RED",
-        "direction": "FALLING",
-        "label": "EXIT"
-      },
-      "XLP": {
-        "weight": 0.0,
-        "cluster": "EQ_DEFN",
-        "cluster_name": "Defensive Equities",
-        "delta_1d": -0.1651,
-        "delta_1w": -0.1651,
-        "delta_1m": -0.1651,
-        "delta_3m": -0.1651,
-        "materiality": "RED",
-        "direction": "FALLING",
-        "label": "EXIT"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       }
     },
-    "new_positions": [
-      {
-        "asset": "TLT",
-        "cluster": "BOND",
-        "cluster_name": "Government & IG Bonds",
-        "weight": 0.2806
-      },
-      {
-        "asset": "TIP",
-        "cluster": "BOND",
-        "cluster_name": "Government & IG Bonds",
-        "weight": 0.1231
-      },
-      {
-        "asset": "SLV",
-        "cluster": "PM",
-        "cluster_name": "Precious Metals",
-        "weight": 0.1136
-      }
-    ],
-    "exited_positions": [
-      {
-        "asset": "XLU",
-        "cluster": "EQ_DEFN",
-        "cluster_name": "Defensive Equities",
-        "prev_weight": 0.1804
-      },
-      {
-        "asset": "HYG",
-        "cluster": "CREDIT",
-        "cluster_name": "High Yield Credit",
-        "prev_weight": 0.2972
-      },
-      {
-        "asset": "XLP",
-        "cluster": "EQ_DEFN",
-        "cluster_name": "Defensive Equities",
-        "prev_weight": 0.1651
-      }
-    ],
+    "new_positions": [],
+    "exited_positions": [],
     "sparkline_data": {
       "BOND": {
         "dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -3225,10 +3124,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3257,12 +3156,12 @@
           0.0,
           0.0,
           0.0,
+          0.4037,
           0.4037
         ]
       },
       "COMMOD": {
         "dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -3291,10 +3190,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "values": [
-          0.1976,
           0.1976,
           0.1976,
           0.1976,
@@ -3323,12 +3222,12 @@
           0.1976,
           0.1976,
           0.1976,
+          0.2541,
           0.2541
         ]
       },
       "CREDIT": {
         "dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -3357,10 +3256,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "values": [
-          0.2972,
           0.2972,
           0.2972,
           0.2972,
@@ -3389,12 +3288,12 @@
           0.2972,
           0.2972,
           0.2972,
+          0.0,
           0.0
         ]
       },
       "CRYPTO": {
         "dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -3423,10 +3322,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3455,12 +3354,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "EQ_DEFN": {
         "dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -3489,10 +3388,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "values": [
-          0.3455,
           0.3455,
           0.3455,
           0.3455,
@@ -3521,12 +3420,12 @@
           0.3455,
           0.3455,
           0.3455,
+          0.0,
           0.0
         ]
       },
       "PM": {
         "dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -3555,10 +3454,10 @@
           "2026-12-15",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "values": [
-          0.1596,
           0.1596,
           0.1596,
           0.1596,
@@ -3587,6 +3486,7 @@
           0.1596,
           0.1596,
           0.1596,
+          0.3422,
           0.3422
         ]
       }
@@ -3752,23 +3652,22 @@
     ],
     "comparison_snapshots": {
       "1d": {
-        "date": "2026-12-17",
+        "date": "2026-12-21",
         "weights": {
-          "GLD": 0.1596,
-          "XLP": 0.1651,
-          "XLU": 0.1804,
-          "HYG": 0.2972,
-          "DBC": 0.1976
+          "GLD": 0.2286,
+          "SLV": 0.1136,
+          "TLT": 0.2806,
+          "TIP": 0.1231,
+          "DBC": 0.2541
         },
         "cluster_weights": {
-          "PM": 0.1596,
-          "EQ_DEFN": 0.3455,
-          "CREDIT": 0.2972,
-          "COMMOD": 0.1976
+          "PM": 0.3422,
+          "BOND": 0.4037,
+          "COMMOD": 0.2541
         }
       },
       "1w": {
-        "date": "2026-12-11",
+        "date": "2026-12-15",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3784,7 +3683,7 @@
         }
       },
       "1m": {
-        "date": "2026-11-18",
+        "date": "2026-11-20",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3800,7 +3699,7 @@
         }
       },
       "3m": {
-        "date": "2026-09-18",
+        "date": "2026-09-22",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3816,7 +3715,7 @@
         }
       },
       "6m": {
-        "date": "2026-06-22",
+        "date": "2026-06-24",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3832,7 +3731,7 @@
         }
       },
       "9m": {
-        "date": "2026-03-24",
+        "date": "2026-03-26",
         "weights": {
           "GLD": 0.1689,
           "XLP": 0.1605,
