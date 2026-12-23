@@ -365,13 +365,14 @@
       }
     ],
     "cluster_weights": {
-      "PM": 0.3422,
+      "PM": 0.3508,
       "EQ_CYCL": 0.0,
       "EQ_DEFN": 0.0,
       "EQ_GROW": 0.0,
       "EQ_INTL": 0.0,
-      "BOND": 0.4037,
-      "COMMOD": 0.2541,
+      "BOND": 0.4006,
+      "CREDIT": 0.0,
+      "COMMOD": 0.2486,
       "CRYPTO": 0.0
     },
     "weight_deltas": {
@@ -2789,7 +2790,7 @@
     "errors": []
   },
   "execution": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "execution_level": "WAIT",
     "total_score": 8,
     "max_score": 18,
@@ -2826,7 +2827,7 @@
         "label": "Neutral"
       }
     },
-    "confirming_count": 14,
+    "confirming_count": 15,
     "conflicting_count": 8,
     "net_assessment": "STRONGLY_CONFIRMING",
     "top_confirming": [
@@ -2836,7 +2837,7 @@
     ],
     "top_conflicting": [
       "PCE Price Index (November 2026) — Personal Income & Outlays in 48h — HIGH-Impact Event kann Richtung und Liquidität verändern",
-      "amihud: ILLIQUID — Wert: 94.92 — Liquiditäts-Risiko",
+      "amihud: ILLIQUID — Wert: 88.14 — Liquiditäts-Risiko",
       "vix_term: BACKWARDATION — Wert: 0.8547 — Liquiditäts-Risiko"
     ],
     "recommendation_action": "WAIT_FOR_CLARITY",
@@ -2845,8 +2846,8 @@
     "event_window": {
       "next_48h_count": 2,
       "next_48h_events": [
-        "GDP Third Estimate Q3 2026 (24h)",
-        "PCE Price Index (November 2026) — Personal Income & Outlays (24h)"
+        "GDP Third Estimate Q3 2026 (0h)",
+        "PCE Price Index (November 2026) — Personal Income & Outlays (0h)"
       ],
       "next_14d_count": 2,
       "convergence_week": false,
@@ -2857,13 +2858,13 @@
         "date": "2026-12-23",
         "event": "GDP Third Estimate Q3 2026",
         "impact": "MEDIUM",
-        "hours_until": 24
+        "hours_until": 0
       },
       {
         "date": "2026-12-23",
         "event": "PCE Price Index (November 2026) — Personal Income & Outlays",
         "impact": "HIGH",
-        "hours_until": 24
+        "hours_until": 0
       }
     ],
     "calendar_monthly": [
@@ -2928,20 +2929,20 @@
         "impact": "MEDIUM"
       }
     ],
-    "briefing_text": "=== EXECUTION ASSESSMENT: WAIT (Score: 8/18) ===\n\nCONFIRMING (14):\n  • COT TLT bestätigt: COT_TREASURY_COMM_NET = 22.2% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT SLV bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • Fund Flows positiv (+0.16% AUM): Geld fließt in Aktien — bestätigt V16 Equity-Exposure\n\nCONFLICTING (8):\n  • PCE Price Index (November 2026) — Personal Income & Outlays in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • amihud: ILLIQUID: Wert: 94.92 — Liquiditäts-Risiko\n  • vix_term: BACKWARDATION: Wert: 0.8547 — Liquiditäts-Risiko\n  • GOLD_DXY_DIVERGENCE: Gold +2.6% UND DXY +2.3% — beide steigen, unsustainable\n  • GOLD_POSITION_VS_DXY: V16 hat 34% Gold/Silber aber DXY steigt +2.3%\n\nNETTO: 14 Confirming vs 8 Conflicting.\n\nEMPFEHLUNG: Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.\n\n(Fallback-Text — LLM nicht verfügbar)",
+    "briefing_text": "=== EXECUTION ASSESSMENT: WAIT (Score: 8/18) ===\n\nCONFIRMING (15):\n  • COT TLT bestätigt: COT_TREASURY_COMM_NET = 22.2% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT SLV bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • Fund Flows positiv (+0.16% AUM): Geld fließt in Aktien — bestätigt V16 Equity-Exposure\n\nCONFLICTING (8):\n  • PCE Price Index (November 2026) — Personal Income & Outlays in 48h: HIGH-Impact Event kann Richtung und Liquidität verändern\n  • amihud: ILLIQUID: Wert: 88.14 — Liquiditäts-Risiko\n  • vix_term: BACKWARDATION: Wert: 0.8547 — Liquiditäts-Risiko\n  • GOLD_DXY_DIVERGENCE: Gold +2.6% UND DXY +2.3% — beide steigen, unsustainable\n  • GOLD_POSITION_VS_DXY: V16 hat 34% Gold/Silber aber DXY steigt +2.3%\n\nNETTO: 15 Confirming vs 8 Conflicting.\n\nEMPFEHLUNG: Nicht heute rebalancen. Warte auf Event-Aufloesung oder Positioning-Shift.\n\n(Fallback-Text — LLM nicht verfügbar)",
     "would_change_my_mind": {
       "execute_if": [],
       "hold_if": []
     }
   },
   "rotation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "status": "ALIGNED",
     "mode": "STABLE",
     "total_absolute_delta_pp": 0.0,
     "material_shifts_count": 0,
-    "days_since_material_rotation": 4,
-    "days_since_state_change": 4,
+    "days_since_material_rotation": 5,
+    "days_since_state_change": 5,
     "trigger": {
       "type": "NONE",
       "label": "Keine materielle Rotation",
@@ -3059,7 +3060,6 @@
     "sparkline_data": {
       "BOND": {
         "dates": [
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -3088,10 +3088,10 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-22"
+          "2026-12-22",
+          "2026-12-23"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3120,12 +3120,12 @@
           0.0,
           0.4037,
           0.4037,
+          0.4037,
           0.4037
         ]
       },
       "COMMOD": {
         "dates": [
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -3154,10 +3154,10 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-22"
+          "2026-12-22",
+          "2026-12-23"
         ],
         "values": [
-          0.1976,
           0.1976,
           0.1976,
           0.1976,
@@ -3184,6 +3184,7 @@
           0.1976,
           0.1976,
           0.1976,
+          0.2541,
           0.2541,
           0.2541,
           0.2541
@@ -3191,7 +3192,6 @@
       },
       "CREDIT": {
         "dates": [
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -3220,10 +3220,10 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-22"
+          "2026-12-22",
+          "2026-12-23"
         ],
         "values": [
-          0.2972,
           0.2972,
           0.2972,
           0.2972,
@@ -3250,6 +3250,7 @@
           0.2972,
           0.2972,
           0.2972,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3257,7 +3258,6 @@
       },
       "CRYPTO": {
         "dates": [
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -3286,10 +3286,10 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-22"
+          "2026-12-22",
+          "2026-12-23"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3318,12 +3318,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "EQ_DEFN": {
         "dates": [
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -3352,10 +3352,10 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-22"
+          "2026-12-22",
+          "2026-12-23"
         ],
         "values": [
-          0.3455,
           0.3455,
           0.3455,
           0.3455,
@@ -3384,12 +3384,12 @@
           0.3455,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "PM": {
         "dates": [
-          "2026-11-06",
           "2026-11-09",
           "2026-11-10",
           "2026-11-11",
@@ -3418,10 +3418,10 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-22"
+          "2026-12-22",
+          "2026-12-23"
         ],
         "values": [
-          0.1596,
           0.1596,
           0.1596,
           0.1596,
@@ -3448,6 +3448,7 @@
           0.1596,
           0.1596,
           0.1596,
+          0.3422,
           0.3422,
           0.3422,
           0.3422
@@ -3615,7 +3616,7 @@
     ],
     "comparison_snapshots": {
       "1d": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "weights": {
           "GLD": 0.2286,
           "SLV": 0.1136,
@@ -3630,7 +3631,7 @@
         }
       },
       "1w": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3662,7 +3663,7 @@
         }
       },
       "3m": {
-        "date": "2026-09-23",
+        "date": "2026-09-24",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3678,7 +3679,7 @@
         }
       },
       "6m": {
-        "date": "2026-06-25",
+        "date": "2026-06-26",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
