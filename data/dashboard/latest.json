@@ -1,18 +1,18 @@
 {
   "schema_version": "2.0",
-  "date": "2026-12-23",
-  "weekday": "Wednesday",
-  "generated_at": "2026-12-23T12:57:02Z",
+  "date": "2026-12-24",
+  "weekday": "Thursday",
+  "generated_at": "2026-12-24T13:01:56Z",
   "degradation_level": "PARTIAL",
   "degradation_banner": "Pipeline Phase 1: Nur V16-Daten. Agenten-Pipeline noch nicht aktiv.",
   "header": {
-    "date": "2026-12-23",
-    "weekday": "Wednesday",
-    "briefing_type": "WATCH",
-    "system_conviction": "LOW",
+    "date": "2026-12-24",
+    "weekday": "Thursday",
+    "briefing_type": "ROUTINE",
+    "system_conviction": "N/A",
     "risk_ampel": "GREEN",
-    "fragility_state": "ELEVATED",
-    "v16_regime": "SOFT_LANDING",
+    "fragility_state": "N/A",
+    "v16_regime": "LATE_EXPANSION",
     "data_quality": "PARTIAL",
     "pipeline_status": "PHASE_1",
     "f6_positions_count": 0,
@@ -26,12 +26,12 @@
     "da_noted": 0,
     "da_rejected": 0,
     "fact_check_corrections": 0,
-    "is_draft_fallback": true
+    "is_draft_fallback": false
   },
   "digest": {
-    "line_1_type_and_delta": "WATCH — V16 Regime: SOFT_LANDING. Conviction: LOW. Risk: GREEN.",
-    "line_2_actions": "Keine Action Items. System stabil.",
-    "line_3_confidence": "Conviction: LOW. Fragility: ELEVATED. Data: DEGRADED."
+    "line_1_type_and_delta": "ROUTINE — V16 Regime: LATE_EXPANSION (State 3: LATE_EXPANSION)",
+    "line_2_actions": "V16 DD-Protect: 0 Assets. Growth=1, Liq=-1, Stress=0.",
+    "line_3_confidence": "Pipeline Phase 1 (nur V16). CAGR=0.0%, Sharpe=0. Agenten-Pipeline noch nicht aktiv."
   },
   "deltas": {
     "has_yesterday": false
@@ -105,7 +105,7 @@
   },
   "layers": {
     "status": "AVAILABLE",
-    "system_regime": "NEUTRAL",
+    "system_regime": "LATE_EXPANSION",
     "regime_stability_pct": null,
     "fragility_state": "ELEVATED",
     "fragility_data": {},
@@ -250,11 +250,11 @@
   },
   "v16": {
     "status": "AVAILABLE",
-    "regime": "SOFT_LANDING",
+    "regime": "LATE_EXPANSION",
     "regime_confidence": null,
-    "macro_state_num": 7,
-    "macro_state_name": "SOFT_LANDING",
-    "growth_signal": 0,
+    "macro_state_num": 3,
+    "macro_state_name": "LATE_EXPANSION",
+    "growth_signal": 1,
     "liq_direction": -1,
     "stress_score": 0,
     "dd_protect_status": "INACTIVE",
@@ -262,8 +262,8 @@
     "current_drawdown": 0.0,
     "dd_protect_threshold": -10.0,
     "current_weights": {
-      "GLD": 0.228599,
-      "SLV": 0.113609,
+      "GLD": 0.168946,
+      "SLV": 0.0,
       "GDX": 0.0,
       "GDXJ": 0.0,
       "SIL": 0.0,
@@ -275,22 +275,22 @@
       "IWM": 0.0,
       "XLK": 0.0,
       "XLV": 0.0,
-      "XLP": 0.0,
-      "XLU": 0.0,
+      "XLP": 0.160505,
+      "XLU": 0.179522,
       "VNQ": 0.0,
       "EEM": 0.0,
       "VGK": 0.0,
-      "TLT": 0.280612,
-      "TIP": 0.123127,
+      "TLT": 0.0,
+      "TIP": 0.0,
       "LQD": 0.0,
-      "HYG": 0.0,
-      "DBC": 0.254053,
+      "HYG": 0.288278,
+      "DBC": 0.202749,
       "BTC": 0.0,
       "ETH": 0.0
     },
     "target_weights": {
-      "GLD": 0.236522,
-      "SLV": 0.114271,
+      "GLD": 0.168946,
+      "SLV": 0.0,
       "GDX": 0.0,
       "GDXJ": 0.0,
       "SIL": 0.0,
@@ -302,16 +302,16 @@
       "IWM": 0.0,
       "XLK": 0.0,
       "XLV": 0.0,
-      "XLP": 0.0,
-      "XLU": 0.0,
+      "XLP": 0.160505,
+      "XLU": 0.179522,
       "VNQ": 0.0,
       "EEM": 0.0,
       "VGK": 0.0,
-      "TLT": 0.273479,
-      "TIP": 0.127134,
+      "TLT": 0.0,
+      "TIP": 0.0,
       "LQD": 0.0,
-      "HYG": 0.0,
-      "DBC": 0.248594,
+      "HYG": 0.288278,
+      "DBC": 0.202749,
       "BTC": 0.0,
       "ETH": 0.0
     },
@@ -344,45 +344,86 @@
     },
     "top_5_weights": [
       {
-        "ticker": "TLT",
-        "weight": 0.280612
+        "ticker": "HYG",
+        "weight": 0.288278
       },
       {
         "ticker": "DBC",
-        "weight": 0.254053
+        "weight": 0.202749
+      },
+      {
+        "ticker": "XLU",
+        "weight": 0.179522
       },
       {
         "ticker": "GLD",
-        "weight": 0.228599
+        "weight": 0.168946
       },
       {
-        "ticker": "TIP",
-        "weight": 0.123127
-      },
-      {
-        "ticker": "SLV",
-        "weight": 0.113609
+        "ticker": "XLP",
+        "weight": 0.160505
       }
     ],
     "cluster_weights": {
-      "PM": 0.3508,
+      "PM": 0.1689,
       "EQ_CYCL": 0.0,
-      "EQ_DEFN": 0.0,
+      "EQ_DEFN": 0.34,
       "EQ_GROW": 0.0,
       "EQ_INTL": 0.0,
-      "BOND": 0.4006,
-      "CREDIT": 0.0,
-      "COMMOD": 0.2486,
+      "BOND": 0.2883,
+      "COMMOD": 0.2027,
       "CRYPTO": 0.0
     },
     "weight_deltas": {
-      "top_increases": [],
-      "top_decreases": [],
-      "rotation_needed": false,
-      "max_delta_pct": 0,
-      "new_positions": [],
-      "exited_positions": [],
-      "total_turnover_pct": 0.0,
+      "top_increases": [
+        {
+          "ticker": "HYG",
+          "delta": 28.83
+        },
+        {
+          "ticker": "XLU",
+          "delta": 17.95
+        },
+        {
+          "ticker": "XLP",
+          "delta": 16.05
+        }
+      ],
+      "top_decreases": [
+        {
+          "ticker": "TLT",
+          "delta": -28.06
+        },
+        {
+          "ticker": "TIP",
+          "delta": -12.31
+        },
+        {
+          "ticker": "SLV",
+          "delta": -11.36
+        },
+        {
+          "ticker": "GLD",
+          "delta": -5.97
+        },
+        {
+          "ticker": "DBC",
+          "delta": -5.13
+        }
+      ],
+      "rotation_needed": true,
+      "max_delta_pct": 28.83,
+      "new_positions": [
+        "XLU",
+        "XLP",
+        "HYG"
+      ],
+      "exited_positions": [
+        "TLT",
+        "SLV",
+        "TIP"
+      ],
+      "total_turnover_pct": 62.83,
       "has_previous": true
     },
     "performance": {
@@ -2748,14 +2789,14 @@
     }
   ],
   "temporal_map": {
-    "market_data_as_of": "2026-12-23T21:00:00Z",
-    "v16_regime_based_on": "2026-12-23 close",
-    "dashboard_rendered_at": "2026-12-23T12:57:02Z"
+    "market_data_as_of": "2026-12-24T21:00:00Z",
+    "v16_regime_based_on": "2026-12-24 close",
+    "dashboard_rendered_at": "2026-12-24T13:01:56Z"
   },
   "agent_r_context": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "briefing_type": "ROUTINE",
-    "regime": "SOFT_LANDING",
+    "regime": "LATE_EXPANSION",
     "regime_transition": false,
     "conviction": "N/A",
     "risk_ampel": "GREEN",
@@ -2770,10 +2811,10 @@
     "regime_stability_pct": null
   },
   "timeseries_row": {
-    "date": "2026-12-23",
-    "regime": "SOFT_LANDING",
-    "macro_state": 7,
-    "growth": 0,
+    "date": "2026-12-24",
+    "regime": "LATE_EXPANSION",
+    "macro_state": 3,
+    "growth": 1,
     "liq_dir": -1,
     "stress": 0,
     "dd_protect_count": 0,
