@@ -5458,48 +5458,48 @@
   },
   "newsletter": {
     "schema_version": "1.2",
-    "date": "2026-12-23",
-    "weekday": "Wednesday",
+    "date": "2026-12-24",
+    "weekday": "Thursday",
     "format": "DAILY",
-    "generated_at": "2026-12-23T13:06:17.094769+00:00",
-    "one_thing": "Composite 61.9 ELEVATED. Regime SOFT_LANDING. LLM nicht verfuegbar — manueller Check empfohlen.",
+    "generated_at": "2026-12-24T13:10:39.528923+00:00",
+    "one_thing": "Composite 72.6 CALM. Regime LATE_EXPANSION. LLM nicht verfuegbar — manueller Check empfohlen.",
     "composite_scores": {
       "tactical": {
-        "score": 61.9,
-        "zone": "ELEVATED",
-        "velocity": 1.3,
-        "acceleration": 6.7
+        "score": 72.6,
+        "zone": "CALM",
+        "velocity": 10.7,
+        "acceleration": 9.4
       },
       "positional": {
-        "score": 53.9,
+        "score": 59.6,
         "zone": "ELEVATED",
-        "velocity": 6.3,
-        "acceleration": 11.7
+        "velocity": 5.7,
+        "acceleration": -0.6
       },
       "structural": {
-        "score": 49.2,
-        "zone": "STRESS",
-        "velocity": 7.0,
-        "acceleration": 13.4
+        "score": 50.1,
+        "zone": "ELEVATED",
+        "velocity": 0.9,
+        "acceleration": -6.1
       }
     },
     "data_integrity": {
-      "score": 86,
-      "total_feeds": 14,
-      "active_feeds": 12,
+      "score": 85,
+      "total_feeds": 13,
+      "active_feeds": 11,
       "stale_feeds": [
         {
-          "name": "3M10Y",
+          "name": "CU_AU",
           "type": "indicator"
         },
         {
-          "name": "REAL_YIELD",
+          "name": "HYG_FLOWS",
           "type": "indicator"
         }
       ]
     },
     "regime_context": {
-      "v16_regime": "SOFT_LANDING",
+      "v16_regime": "LATE_EXPANSION",
       "regime_duration_days": 1,
       "previous_regime": null,
       "system_regime": "NEUTRAL",
@@ -5508,41 +5508,41 @@
         "available": false
       }
     },
-    "regime_interpretation": "V16 Regime: SOFT_LANDING. Keine LLM-Interpretation verfuegbar.",
+    "regime_interpretation": "V16 Regime: LATE_EXPANSION. Keine LLM-Interpretation verfuegbar.",
     "portfolio_attribution": {
       "total_pnl_pct": null,
       "positions": [
         {
-          "asset": "TLT",
-          "weight_pct": 28.1,
+          "asset": "HYG",
+          "weight_pct": 28.8,
           "pnl_pct": null,
           "pnl_contribution": null,
           "held_days": null
         },
         {
           "asset": "DBC",
-          "weight_pct": 25.4,
+          "weight_pct": 20.3,
+          "pnl_pct": null,
+          "pnl_contribution": null,
+          "held_days": null
+        },
+        {
+          "asset": "XLU",
+          "weight_pct": 18.0,
           "pnl_pct": null,
           "pnl_contribution": null,
           "held_days": null
         },
         {
           "asset": "GLD",
-          "weight_pct": 22.9,
+          "weight_pct": 16.9,
           "pnl_pct": null,
           "pnl_contribution": null,
           "held_days": null
         },
         {
-          "asset": "TIP",
-          "weight_pct": 12.3,
-          "pnl_pct": null,
-          "pnl_contribution": null,
-          "held_days": null
-        },
-        {
-          "asset": "SLV",
-          "weight_pct": 11.4,
+          "asset": "XLP",
+          "weight_pct": 16.1,
           "pnl_pct": null,
           "pnl_contribution": null,
           "held_days": null
@@ -5553,9 +5553,9 @@
     },
     "risk_heatmap": {
       "positions": [
-        "TLT",
+        "HYG",
         "DBC",
-        "GLD"
+        "XLU"
       ],
       "risk_factors": [
         "Credit Spreads",
@@ -5564,9 +5564,9 @@
       ],
       "matrix": [
         [
-          "UNKNOWN",
-          "UNKNOWN",
-          "UNKNOWN"
+          "DIREKT",
+          "INDIREKT",
+          "DIREKT"
         ],
         [
           "INDIREKT",
@@ -5574,9 +5574,9 @@
           "INDIREKT"
         ],
         [
+          "INDIREKT",
           "MINIMAL",
-          "SAFE_HAVEN",
-          "MINIMAL"
+          "INDIREKT"
         ]
       ],
       "assessments": {}
@@ -5586,10 +5586,10 @@
         {
           "key": "HY_OAS",
           "name": "High Yield Credit Spreads (OAS)",
-          "value": 357.0,
+          "value": 358.0,
           "unit_label": "bps",
-          "normalized": 76.2,
-          "weight": 0.18,
+          "normalized": 76.0,
+          "weight": 0.2,
           "status": "OK",
           "alert": false,
           "what": "Der Risikoaufschlag, den Unternehmen mit schwacher Bonitaet gegenueber Staatsanleihen zahlen muessen. Misst den Grad an Credit-Stress im Markt — je hoeher der Spread, desto mehr Angst vor Zahlungsausfaellen.",
@@ -5598,40 +5598,12 @@
           "current_assessment": ""
         },
         {
-          "key": "NET_LIQ",
-          "name": "Netto-Liquiditaet (Fed Reserve Drain Proxy)",
-          "value": 16059999999.999998,
-          "unit_label": "$",
-          "normalized": 0.0,
-          "weight": 0.15,
-          "status": "OK",
-          "alert": true,
-          "what": "Verfuegbare Liquiditaet im Finanzsystem: Fed-Bilanz minus Treasury General Account minus Reverse Repo. Steigende Liquiditaet hebt alle Risiko-Assets. Fallende Liquiditaet drueckt alles.",
-          "thresholds": "Ueber $6.5T = reichlich. $5.5-6.5T = normal. Unter $5.5T = restriktiv. Unter $5.0T = Stress. Die Richtung (steigend/fallend) ist wichtiger als das Niveau.",
-          "why_it_matters": "Liquiditaet ist der wichtigste Makro-Treiber fuer ALLE Assets im Portfolio. Steigende Liq hebt DBC, GLD und HYG gleichzeitig. Fallende Liq drueckt alles — kein Versteck ausser Cash und kurze Treasuries.",
-          "current_assessment": ""
-        },
-        {
-          "key": "VIX_TERM",
-          "name": "VIX Term Structure (VIX/VIX3M Ratio)",
-          "value": 0.8547,
-          "unit_label": "Ratio",
-          "normalized": 84.4,
-          "weight": 0.13,
-          "status": "OK",
-          "alert": false,
-          "what": "Verhaeltnis zwischen kurzfristiger (30d) und mittelfristiger (90d) erwarteter Aktienvolatilitaet. Normalerweise ist kurzfristige Vol niedriger (Ratio unter 1.0). Wenn das Ratio ueber 1.0 steigt (Inversion), erwarten Haendler JETZT mehr Turbulenzen als in 3 Monaten — ein Panik-Signal.",
-          "thresholds": "Unter 0.85 = sehr ruhig. 0.85-0.95 = normal. 0.95-1.0 = erhoehte Wachsamkeit. Ueber 1.0 = INVERTIERT — automatisch -15 Punkte Composite Penalty.",
-          "why_it_matters": "Inversion trifft alle Risk-On-Positionen (HYG, DBC). GLD profitiert typischerweise als Safe Haven. Einer der zuverlaessigsten Stress-Indikatoren ueberhaupt.",
-          "current_assessment": ""
-        },
-        {
           "key": "BREADTH",
           "name": "Marktbreite (Advance/Decline Proxy)",
           "value": 2.5,
           "unit_label": "Ratio",
           "normalized": 100.0,
-          "weight": 0.12,
+          "weight": 0.15,
           "status": "OK",
           "alert": false,
           "what": "Misst wie breit eine Rallye oder ein Sell-Off getragen wird. Hohe Breadth = viele Aktien steigen (gesunde Rallye). Niedrige Breadth = nur wenige Mega-Caps tragen den Index (fragil).",
@@ -5640,56 +5612,70 @@
           "current_assessment": ""
         },
         {
+          "key": "CU_AU",
+          "name": "Copper/Gold Ratio",
+          "value": null,
+          "unit_label": "Ratio",
+          "normalized": null,
+          "weight": 0.15,
+          "status": "MISSING",
+          "alert": false,
+          "what": "Kupferpreis geteilt durch Goldpreis. Kupfer = Industrie (steigt bei Wachstum), Gold = Sicherheit (steigt bei Angst). Das Ratio misst 'Wachstum vs. Sicherheit' im Markt.",
+          "thresholds": "Ueber 0.25 = starke Wirtschaft. 0.18-0.25 = normal. 0.12-0.18 = Schwaeche. Unter 0.12 = extreme Risikoaversion. Trend wichtiger als Niveau.",
+          "why_it_matters": "Direkt relevant fuer DBC: fallendes Ratio = nachlassende Industrienachfrage = DBC unter Druck. GLD profitiert gleichzeitig. In LATE_EXPANSION hat CU/AU 15% Gewicht — dritthoechstes im Composite.",
+          "current_assessment": ""
+        },
+        {
+          "key": "VIX_TERM",
+          "name": "VIX Term Structure (VIX/VIX3M Ratio)",
+          "value": 0.8184,
+          "unit_label": "Ratio",
+          "normalized": 94.7,
+          "weight": 0.12,
+          "status": "OK",
+          "alert": false,
+          "what": "Verhaeltnis zwischen kurzfristiger (30d) und mittelfristiger (90d) erwarteter Aktienvolatilitaet. Normalerweise ist kurzfristige Vol niedriger (Ratio unter 1.0). Wenn das Ratio ueber 1.0 steigt (Inversion), erwarten Haendler JETZT mehr Turbulenzen als in 3 Monaten — ein Panik-Signal.",
+          "thresholds": "Unter 0.85 = sehr ruhig. 0.85-0.95 = normal. 0.95-1.0 = erhoehte Wachsamkeit. Ueber 1.0 = INVERTIERT — automatisch -15 Punkte Composite Penalty.",
+          "why_it_matters": "Inversion trifft alle Risk-On-Positionen (HYG, DBC). GLD profitiert typischerweise als Safe Haven. Einer der zuverlaessigsten Stress-Indikatoren ueberhaupt.",
+          "current_assessment": ""
+        },
+        {
+          "key": "NET_LIQ",
+          "name": "Netto-Liquiditaet (Fed Reserve Drain Proxy)",
+          "value": 16059999999.999998,
+          "unit_label": "$",
+          "normalized": 0.0,
+          "weight": 0.1,
+          "status": "OK",
+          "alert": true,
+          "what": "Verfuegbare Liquiditaet im Finanzsystem: Fed-Bilanz minus Treasury General Account minus Reverse Repo. Steigende Liquiditaet hebt alle Risiko-Assets. Fallende Liquiditaet drueckt alles.",
+          "thresholds": "Ueber $6.5T = reichlich. $5.5-6.5T = normal. Unter $5.5T = restriktiv. Unter $5.0T = Stress. Die Richtung (steigend/fallend) ist wichtiger als das Niveau.",
+          "why_it_matters": "Liquiditaet ist der wichtigste Makro-Treiber fuer ALLE Assets im Portfolio. Steigende Liq hebt DBC, GLD und HYG gleichzeitig. Fallende Liq drueckt alles — kein Versteck ausser Cash und kurze Treasuries.",
+          "current_assessment": ""
+        }
+      ],
+      "regime_sensitive": [
+        {
           "key": "2Y10Y",
           "name": "Yield Curve 10Y-2Y (Zinsstrukturkurve)",
           "value": 0.17,
           "unit_label": "%",
           "normalized": 42.2,
-          "weight": 0.1,
+          "weight": 0.08,
           "status": "OK",
           "alert": false,
           "what": "Differenz zwischen 10-Jahres- und 2-Jahres-US-Staatsanleihenrendite. Negativ = invertiert — historisch der zuverlaessigste Rezessions-Indikator. Jede US-Rezession seit 1970 wurde vorhergesagt (Vorlauf 6-18 Monate).",
           "thresholds": "Ueber +1.0% = steil (Erholung). 0 bis +1.0% = normal. -0.5 bis 0% = flach/leicht invertiert (Warnsignal). Unter -0.5% = tief invertiert (Rezession wahrscheinlich). ACHTUNG: Re-Steepening (zurueck zu positiv) ist oft die gefaehrlichste Phase — signalisiert unmittelbar bevorstehende Rezession.",
           "why_it_matters": "Direkte Implikation fuer V16-Regime: Reinversion oder schnelles Steepening kann Regime-Wechsel ausloesen. HYG besonders verwundbar bei Shift zu CONTRACTION.",
           "current_assessment": ""
-        }
-      ],
-      "regime_sensitive": [
-        {
-          "key": "3M10Y",
-          "name": "Yield Curve 10Y-3M",
-          "value": null,
-          "unit_label": "%",
-          "normalized": null,
-          "weight": 0.08,
-          "status": "MISSING",
-          "alert": false,
-          "what": "Wie 2Y10Y, aber mit 3-Monats-Zinssatz. In der Forschung der praezisere Rezessions-Indikator, weil der 3M-Satz die aktuelle Fed-Politik direkter abbildet.",
-          "thresholds": "Ueber +1.5% = steil. 0 bis +1.5% = normal. Unter 0% = invertiert (starkes Signal). Unter -1.0% = tief invertiert (historisch selten, immer gefolgt von Rezession).",
-          "why_it_matters": "Bestaetigt oder widerspricht 2Y10Y. Wenn beide invertiert: Rezessions-Wahrscheinlichkeit steigt drastisch. 15% Gewicht im STRUCTURAL Score.",
-          "current_assessment": ""
-        },
-        {
-          "key": "REAL_YIELD",
-          "name": "Real Yield (10Y TIPS)",
-          "value": null,
-          "unit_label": "%",
-          "normalized": null,
-          "weight": 0.08,
-          "status": "MISSING",
-          "alert": false,
-          "what": "Rendite inflationsgeschuetzter US-Staatsanleihen — die 'echte' Rendite nach Inflation. Niedrige/negative Real Yields = lockere Finanzbedingungen. Hohe Real Yields = restriktiv.",
-          "thresholds": "Unter 0% = sehr lockere Bedingungen (Gold profitiert stark). 0-1.5% = neutral. 1.5-2.5% = restriktiv. Ueber 2.5% = stark restriktiv (drueckt alle Bewertungen).",
-          "why_it_matters": "Gold (GLD) ist besonders sensitiv: negative Real Yields sind historisch der staerkste Gold-Treiber. Steigende Real Yields sind Gift fuer GLD. Auch DBC leidet bei hohen Real Yields (staerkerer Dollar).",
-          "current_assessment": ""
         },
         {
           "key": "MOVE",
           "name": "MOVE Index (Bond-Volatilitaet)",
-          "value": 86.93,
+          "value": 85.05,
           "unit_label": "Index",
-          "normalized": 93.1,
-          "weight": 0.08,
+          "normalized": 95.0,
+          "weight": 0.1,
           "status": "OK",
           "alert": false,
           "what": "Der 'VIX fuer Anleihen' — erwartete Volatilitaet am US-Treasury-Markt. Hohe Werte = Unsicherheit ueber Zinsentwicklung und Fed-Politik. Seit 2022 besonders bedeutend, weil die Fed der dominante Markt-Treiber ist.",
@@ -5698,17 +5684,17 @@
           "current_assessment": ""
         },
         {
-          "key": "PUT_CALL",
-          "name": "Put/Call Ratio",
-          "value": 0.715,
-          "unit_label": "Ratio",
-          "normalized": 97.5,
-          "weight": 0.08,
-          "status": "OK",
+          "key": "HYG_FLOWS",
+          "name": "HYG Fund Flows (Wochenzufluesse)",
+          "value": null,
+          "unit_label": "$",
+          "normalized": null,
+          "weight": 0.1,
+          "status": "MISSING",
           "alert": false,
-          "what": "Verhaeltnis von Put-Optionen (Absicherung/Wetten auf Kursfall) zu Call-Optionen (Wetten auf Anstieg). Eine der direktesten Messungen von Angst vs. Gier am Markt.",
-          "thresholds": "Unter 0.7 = extreme Sorglosigkeit (kontraer: Warnsignal). 0.7-0.9 = normal. 0.9-1.1 = erhoehte Vorsicht. Ueber 1.1 = Angst. Ueber 1.3 = Panik (kontraer: oft Boden).",
-          "why_it_matters": "Kontraerer Indikator: Sehr niedriges P/C in LATE_EXPANSION = Markt nicht abgesichert, Schock trifft haerter. Sehr hohes P/C in CONTRACTION = Panik moeglicherweise eingepreist (kontraeres Kaufsignal).",
+          "what": "Netto-Kapitalzufluesse in High-Yield-Bond-Fonds. Positive Flows = Anleger kaufen Kreditrisiko. Negative = Anleger verkaufen. Direktes Mass fuer Nachfrage nach genau der Asset-Klasse unserer groessten Position.",
+          "thresholds": "Ueber +$500M/Wo = starke Zufluesse. 0 bis +$500M = neutral. -$500M bis 0 = leichte Abfluesse. -$500M bis -$1B = erhoehte Abfluesse. Unter -$1B = Kapitalflucht (akutes Warnsignal).",
+          "why_it_matters": "Direkt relevant fuer HYG — anhaltende Abfluesse druecken den Kurs auch ohne fundamentale Spread-Veraenderung, weil ETF-Market-Maker Anleihen liquidieren muessen.",
           "current_assessment": ""
         }
       ],
@@ -5717,12 +5703,12 @@
     "pipeline_coherence": {
       "score": 79,
       "subsystems": {
-        "v16": "SOFT_LANDING",
+        "v16": "LATE_EXPANSION",
         "market_analyst": "NEUTRAL",
         "ic_consensus": "NEUTRAL",
         "risk_officer": "GREEN",
         "cio": "WATCH",
-        "execution_advisor": "WAIT"
+        "execution_advisor": "CAUTION"
       },
       "divergences": []
     },
@@ -5730,25 +5716,20 @@
     "behavioral": {
       "anchoring_alerts": [
         {
-          "asset": "TLT",
-          "weight_pct": 28.1,
-          "question": "Wuerdest du TLT heute NEU kaufen bei 28.1%?"
+          "asset": "HYG",
+          "weight_pct": 28.8,
+          "question": "Wuerdest du HYG heute NEU kaufen bei 28.8%?"
         },
         {
           "asset": "DBC",
-          "weight_pct": 25.4,
-          "question": "Wuerdest du DBC heute NEU kaufen bei 25.4%?"
-        },
-        {
-          "asset": "GLD",
-          "weight_pct": 22.9,
-          "question": "Wuerdest du GLD heute NEU kaufen bei 22.9%?"
+          "weight_pct": 20.3,
+          "question": "Wuerdest du DBC heute NEU kaufen bei 20.3%?"
         }
       ],
       "inaction_tracker": {
         "status": "WARTEN_IST_STRATEGIE"
       },
-      "system_action": "WAIT"
+      "system_action": "CAUTION"
     },
     "against_you": {
       "positions": [],
@@ -5765,20 +5746,7 @@
         "regime_age_days": 1
       }
     },
-    "catalysts_48h": [
-      {
-        "date": "2026-12-23",
-        "event": "GDP Third Estimate Q3 2026",
-        "impact": "MEDIUM",
-        "hours_until": 0
-      },
-      {
-        "date": "2026-12-23",
-        "event": "PCE Price Index (November 2026) — Personal Income & Outlays",
-        "impact": "HIGH",
-        "hours_until": 0
-      }
-    ],
+    "catalysts_48h": [],
     "intelligence_digest": {
       "ic_net_direction": "NEUTRAL",
       "ic_net_score": -2,
@@ -5799,121 +5767,121 @@
     "breaking_news": [
       {
         "category": "GEOPOLITIK",
-        "title": "En route to US, Eisenkot says Netanyahu didn’t tell him during handover about Iran attack plan | The Times of Israel",
+        "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran | Reuters",
         "impact": "HIGH",
-        "source": "www.timesofisrael.com",
+        "source": "www.reuters.com",
         "portfolio_transmission": {
           "DBC": {
             "direction": "BULLISH",
             "mechanism": "Geopolitical risk → commodity bid",
-            "exposure_pct": 25.4
+            "exposure_pct": 20.3
           },
           "HYG": {
             "direction": "BEARISH",
             "mechanism": "Risk-off → credit spread widening",
-            "exposure_pct": 0.0
+            "exposure_pct": 28.8
           },
           "GLD": {
             "direction": "BULLISH",
             "mechanism": "Safe haven flows",
-            "exposure_pct": 22.9
+            "exposure_pct": 16.9
           }
         }
       },
       {
         "category": "GEOPOLITIK",
-        "title": "Israeli PM Eisenkot says he was not aware of Netanyahu's Iran attack plan - POLITICO",
-        "impact": "HIGH",
-        "source": "www.politico.com",
-        "portfolio_transmission": {
-          "DBC": {
-            "direction": "BULLISH",
-            "mechanism": "Geopolitical risk → commodity bid",
-            "exposure_pct": 25.4
-          },
-          "HYG": {
-            "direction": "BEARISH",
-            "mechanism": "Risk-off → credit spread widening",
-            "exposure_pct": 0.0
-          },
-          "GLD": {
-            "direction": "BULLISH",
-            "mechanism": "Safe haven flows",
-            "exposure_pct": 22.9
-          }
-        }
-      },
-      {
-        "category": "GEOPOLITIK",
-        "title": "Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says - ABC News",
-        "impact": "HIGH",
-        "source": "abcnews.com",
-        "portfolio_transmission": {
-          "DBC": {
-            "direction": "BULLISH",
-            "mechanism": "Geopolitical risk → commodity bid",
-            "exposure_pct": 25.4
-          },
-          "HYG": {
-            "direction": "BEARISH",
-            "mechanism": "Risk-off → credit spread widening",
-            "exposure_pct": 0.0
-          },
-          "GLD": {
-            "direction": "BULLISH",
-            "mechanism": "Safe haven flows",
-            "exposure_pct": 22.9
-          }
-        }
-      },
-      {
-        "category": "GEOPOLITIK",
-        "title": "Iran war live: IRGC says 2 tankers on fire in Hormuz, US drone downed | US-Israel war on Iran News | Al Jazeera",
+        "title": "Iran war updates: Strikes target Yemen’s Sanaa as tankers burn in Hormuz | US-Israel war on Iran News | Al Jazeera",
         "impact": "HIGH",
         "source": "www.aljazeera.com",
         "portfolio_transmission": {
           "DBC": {
             "direction": "BULLISH",
             "mechanism": "Geopolitical risk → commodity bid",
-            "exposure_pct": 25.4
+            "exposure_pct": 20.3
           },
           "HYG": {
             "direction": "BEARISH",
             "mechanism": "Risk-off → credit spread widening",
-            "exposure_pct": 0.0
+            "exposure_pct": 28.8
           },
           "GLD": {
             "direction": "BULLISH",
             "mechanism": "Safe haven flows",
-            "exposure_pct": 22.9
+            "exposure_pct": 16.9
           }
         }
       },
       {
         "category": "GEOPOLITIK",
-        "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
+        "title": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says - ABC News",
         "impact": "HIGH",
-        "source": "finance.yahoo.com",
+        "source": "abcnews.com",
         "portfolio_transmission": {
           "DBC": {
             "direction": "BULLISH",
             "mechanism": "Geopolitical risk → commodity bid",
-            "exposure_pct": 25.4
+            "exposure_pct": 20.3
           },
           "HYG": {
             "direction": "BEARISH",
             "mechanism": "Risk-off → credit spread widening",
-            "exposure_pct": 0.0
+            "exposure_pct": 28.8
           },
           "GLD": {
             "direction": "BULLISH",
             "mechanism": "Safe haven flows",
-            "exposure_pct": 22.9
+            "exposure_pct": 16.9
+          }
+        }
+      },
+      {
+        "category": "GEOPOLITIK",
+        "title": "Iran war live: IRGC says 3 tankers hit in Hormuz, 2 US drones destroyed | US-Israel war on Iran News | Al Jazeera",
+        "impact": "HIGH",
+        "source": "www.aljazeera.com",
+        "portfolio_transmission": {
+          "DBC": {
+            "direction": "BULLISH",
+            "mechanism": "Geopolitical risk → commodity bid",
+            "exposure_pct": 20.3
+          },
+          "HYG": {
+            "direction": "BEARISH",
+            "mechanism": "Risk-off → credit spread widening",
+            "exposure_pct": 28.8
+          },
+          "GLD": {
+            "direction": "BULLISH",
+            "mechanism": "Safe haven flows",
+            "exposure_pct": 16.9
+          }
+        }
+      },
+      {
+        "category": "GEOPOLITIK",
+        "title": "Tucker Carlson Warns of Iran Energy Crisis, Questions Hegseth's Adelson Ties - Benzinga",
+        "impact": "HIGH",
+        "source": "www.benzinga.com",
+        "portfolio_transmission": {
+          "DBC": {
+            "direction": "BULLISH",
+            "mechanism": "Geopolitical risk → commodity bid",
+            "exposure_pct": 20.3
+          },
+          "HYG": {
+            "direction": "BEARISH",
+            "mechanism": "Risk-off → credit spread widening",
+            "exposure_pct": 28.8
+          },
+          "GLD": {
+            "direction": "BULLISH",
+            "mechanism": "Safe haven flows",
+            "exposure_pct": 16.9
           }
         }
       }
     ],
-    "breaking_news_summary": "BREAKING: En route to US, Eisenkot says Netanyahu didn’t tell him during handover about Ir",
+    "breaking_news_summary": "BREAKING: Oil prices settle 3% lower after Trump rules out immediate military action again",
     "warning_triggers": [],
     "contrarian_check": null,
     "prediction_log": {
@@ -5922,8 +5890,8 @@
     "anchor_type": "CRITICAL",
     "crypto_briefing": {
       "available": true,
-      "date": "2026-12-23",
-      "btc_price": 47202.0,
+      "date": "2026-12-24",
+      "btc_price": 48581.0,
       "ensemble_daily": 0.0,
       "ensemble_weekly": null,
       "ensemble_changed": "False",
@@ -5932,9 +5900,9 @@
       "mom_6M": false,
       "mom_12M": false,
       "below_200wma": true,
-      "wma_200": 65411.31,
+      "wma_200": 65434.76,
       "below_wma_changed": false,
-      "btc_dominance": 53.9,
+      "btc_dominance": 54.21,
       "phase": null,
       "phase_name": null,
       "weekly_alloc_total": null,
