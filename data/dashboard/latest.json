@@ -370,7 +370,8 @@
       "EQ_DEFN": 0.34,
       "EQ_GROW": 0.0,
       "EQ_INTL": 0.0,
-      "BOND": 0.2883,
+      "BOND": 0.0,
+      "CREDIT": 0.2883,
       "COMMOD": 0.2027,
       "CRYPTO": 0.0
     },
@@ -2772,7 +2773,7 @@
     "errors": []
   },
   "execution": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "execution_level": "CAUTION",
     "total_score": 6,
     "max_score": 18,
@@ -2810,7 +2811,7 @@
       }
     },
     "confirming_count": 16,
-    "conflicting_count": 10,
+    "conflicting_count": 9,
     "net_assessment": "STRONGLY_CONFIRMING",
     "top_confirming": [
       "Keine HIGH-Impact Events in 48h — Nächste 14d: 0 HIGH Events",
@@ -2818,9 +2819,9 @@
       "COT DBC bestätigt — COT_GOLD_COMM_NET = 0.0% — kein Conflict"
     ],
     "top_conflicting": [
-      "amihud: ILLIQUID — Wert: 88.98 — Liquiditäts-Risiko",
-      "vix_term: BACKWARDATION — Wert: 0.8184 — Liquiditäts-Risiko",
-      "GOLD_DXY_DIVERGENCE — Gold +1.8% UND DXY +2.5% — beide steigen, unsustainable"
+      "amihud: ILLIQUID — Wert: 94.07 — Liquiditäts-Risiko",
+      "vix_term: BACKWARDATION — Wert: 0.7921 — Liquiditäts-Risiko",
+      "GOLD_DXY_DIVERGENCE — Gold +1.5% UND DXY +2.3% — beide steigen, unsustainable"
     ],
     "recommendation_action": "EXECUTE_WITH_LIMITS",
     "recommendation_short": "Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.",
@@ -2895,24 +2896,24 @@
         "impact": "MEDIUM"
       }
     ],
-    "briefing_text": "=== EXECUTION ASSESSMENT: CAUTION (Score: 6/18) ===\n\nCONFIRMING (16):\n  • Keine HIGH-Impact Events in 48h: Nächste 14d: 0 HIGH Events\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (10):\n  • amihud: ILLIQUID: Wert: 88.98 — Liquiditäts-Risiko\n  • vix_term: BACKWARDATION: Wert: 0.8184 — Liquiditäts-Risiko\n  • GOLD_DXY_DIVERGENCE: Gold +1.8% UND DXY +2.5% — beide steigen, unsustainable\n  • GOLD_POSITION_VS_DXY: V16 hat 17% Gold/Silber aber DXY steigt +2.5%\n  • COMMODITY_VS_COPPER: V16 hat 37% Commodity-Exposure aber Copper SMA50 Falling\n\nNETTO: 16 Confirming vs 10 Conflicting.\n\nEMPFEHLUNG: Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.\n\n(Fallback-Text — LLM nicht verfügbar)",
+    "briefing_text": "=== EXECUTION ASSESSMENT: CAUTION (Score: 6/18) ===\n\nCONFIRMING (16):\n  • Keine HIGH-Impact Events in 48h: Nächste 14d: 0 HIGH Events\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (9):\n  • amihud: ILLIQUID: Wert: 94.07 — Liquiditäts-Risiko\n  • vix_term: BACKWARDATION: Wert: 0.7921 — Liquiditäts-Risiko\n  • GOLD_DXY_DIVERGENCE: Gold +1.5% UND DXY +2.3% — beide steigen, unsustainable\n  • GOLD_POSITION_VS_DXY: V16 hat 17% Gold/Silber aber DXY steigt +2.3%\n  • COMMODITY_VS_COPPER: V16 hat 37% Commodity-Exposure aber Copper SMA50 Falling\n\nNETTO: 16 Confirming vs 9 Conflicting.\n\nEMPFEHLUNG: Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.\n\n(Fallback-Text — LLM nicht verfügbar)",
     "would_change_my_mind": {
       "execute_if": [],
       "hold_if": []
     }
   },
   "rotation": {
-    "date": "2026-12-24",
-    "status": "BIG_ROTATION",
-    "mode": "STATE_TRANSITION",
-    "total_absolute_delta_pp": 125.7,
-    "material_shifts_count": 5,
-    "days_since_material_rotation": 0,
-    "days_since_state_change": 0,
+    "date": "2026-12-25",
+    "status": "ALIGNED",
+    "mode": "STABLE",
+    "total_absolute_delta_pp": 0.0,
+    "material_shifts_count": 0,
+    "days_since_material_rotation": 1,
+    "days_since_state_change": 1,
     "trigger": {
-      "type": "STATE_CHANGE",
-      "label": "State 7 → 3: LATE_EXPANSION",
-      "detail": "Growth: POSITIVE, Liquidity: TIGHTENING"
+      "type": "NONE",
+      "label": "Keine materielle Rotation",
+      "detail": null
     },
     "dd_protect": {
       "active": false,
@@ -2939,44 +2940,36 @@
     },
     "cluster_deltas": {
       "EQ_DEFN": {
-        "delta_1d": 0.34,
-        "delta_1w": -0.0055,
+        "delta_1d": 0.0,
+        "delta_1w": 0.34,
         "delta_1m": -0.0055,
         "delta_3m": -0.0055,
-        "materiality": "RED",
-        "direction": "RISING"
+        "materiality": "GREEN",
+        "direction": "STABLE"
       },
       "CREDIT": {
-        "delta_1d": 0.2883,
-        "delta_1w": -0.0089,
+        "delta_1d": 0.0,
+        "delta_1w": 0.2883,
         "delta_1m": -0.0089,
         "delta_3m": -0.0089,
-        "materiality": "RED",
-        "direction": "RISING"
+        "materiality": "GREEN",
+        "direction": "STABLE"
       },
       "COMMOD": {
-        "delta_1d": -0.0514,
-        "delta_1w": 0.0051,
+        "delta_1d": 0.0,
+        "delta_1w": -0.0514,
         "delta_1m": 0.0051,
         "delta_3m": 0.0051,
-        "materiality": "ORANGE",
-        "direction": "FALLING"
+        "materiality": "GREEN",
+        "direction": "STABLE"
       },
       "PM": {
-        "delta_1d": -0.1733,
-        "delta_1w": 0.0093,
+        "delta_1d": 0.0,
+        "delta_1w": -0.1733,
         "delta_1m": 0.0093,
         "delta_3m": 0.0093,
-        "materiality": "RED",
-        "direction": "FALLING"
-      },
-      "BOND": {
-        "delta_1d": -0.4037,
-        "delta_1w": null,
-        "delta_1m": null,
-        "delta_3m": null,
-        "materiality": "RED",
-        "direction": "FALLING"
+        "materiality": "GREEN",
+        "direction": "STABLE"
       }
     },
     "asset_details": {
@@ -2984,143 +2977,68 @@
         "weight": 0.2883,
         "cluster": "CREDIT",
         "cluster_name": "High Yield Credit",
-        "delta_1d": 0.2883,
-        "delta_1w": -0.0089,
+        "delta_1d": 0.0,
+        "delta_1w": 0.2883,
         "delta_1m": -0.0089,
         "delta_3m": -0.0089,
-        "materiality": "RED",
-        "direction": "RISING",
-        "label": "NEW"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "DBC": {
         "weight": 0.2027,
         "cluster": "COMMOD",
         "cluster_name": "Commodities",
-        "delta_1d": -0.0514,
-        "delta_1w": 0.0051,
+        "delta_1d": 0.0,
+        "delta_1w": -0.0514,
         "delta_1m": 0.0051,
         "delta_3m": 0.0051,
-        "materiality": "ORANGE",
-        "direction": "FALLING",
-        "label": "SHIFT"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "XLU": {
         "weight": 0.1795,
         "cluster": "EQ_DEFN",
         "cluster_name": "Defensive Equities",
-        "delta_1d": 0.1795,
-        "delta_1w": -0.0009,
+        "delta_1d": 0.0,
+        "delta_1w": 0.1795,
         "delta_1m": -0.0009,
         "delta_3m": -0.0009,
-        "materiality": "RED",
-        "direction": "RISING",
-        "label": "NEW"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "GLD": {
         "weight": 0.1689,
         "cluster": "PM",
         "cluster_name": "Precious Metals",
-        "delta_1d": -0.0597,
-        "delta_1w": 0.0093,
+        "delta_1d": 0.0,
+        "delta_1w": -0.0597,
         "delta_1m": 0.0093,
         "delta_3m": 0.0093,
-        "materiality": "ORANGE",
-        "direction": "FALLING",
-        "label": "SHIFT"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       },
       "XLP": {
         "weight": 0.1605,
         "cluster": "EQ_DEFN",
         "cluster_name": "Defensive Equities",
-        "delta_1d": 0.1605,
-        "delta_1w": -0.0046,
+        "delta_1d": 0.0,
+        "delta_1w": 0.1605,
         "delta_1m": -0.0046,
         "delta_3m": -0.0046,
-        "materiality": "RED",
-        "direction": "RISING",
-        "label": "NEW"
-      },
-      "TLT": {
-        "weight": 0.0,
-        "cluster": "BOND",
-        "cluster_name": "Government & IG Bonds",
-        "delta_1d": -0.2806,
-        "delta_1w": null,
-        "delta_1m": null,
-        "delta_3m": null,
-        "materiality": "RED",
-        "direction": "FALLING",
-        "label": "EXIT"
-      },
-      "TIP": {
-        "weight": 0.0,
-        "cluster": "BOND",
-        "cluster_name": "Government & IG Bonds",
-        "delta_1d": -0.1231,
-        "delta_1w": null,
-        "delta_1m": null,
-        "delta_3m": null,
-        "materiality": "RED",
-        "direction": "FALLING",
-        "label": "EXIT"
-      },
-      "SLV": {
-        "weight": 0.0,
-        "cluster": "PM",
-        "cluster_name": "Precious Metals",
-        "delta_1d": -0.1136,
-        "delta_1w": null,
-        "delta_1m": null,
-        "delta_3m": null,
-        "materiality": "RED",
-        "direction": "FALLING",
-        "label": "EXIT"
+        "materiality": "GREEN",
+        "direction": "STABLE",
+        "label": "HOLD"
       }
     },
-    "new_positions": [
-      {
-        "asset": "HYG",
-        "cluster": "CREDIT",
-        "cluster_name": "High Yield Credit",
-        "weight": 0.2883
-      },
-      {
-        "asset": "XLU",
-        "cluster": "EQ_DEFN",
-        "cluster_name": "Defensive Equities",
-        "weight": 0.1795
-      },
-      {
-        "asset": "XLP",
-        "cluster": "EQ_DEFN",
-        "cluster_name": "Defensive Equities",
-        "weight": 0.1605
-      }
-    ],
-    "exited_positions": [
-      {
-        "asset": "TLT",
-        "cluster": "BOND",
-        "cluster_name": "Government & IG Bonds",
-        "prev_weight": 0.2806
-      },
-      {
-        "asset": "TIP",
-        "cluster": "BOND",
-        "cluster_name": "Government & IG Bonds",
-        "prev_weight": 0.1231
-      },
-      {
-        "asset": "SLV",
-        "cluster": "PM",
-        "cluster_name": "Precious Metals",
-        "prev_weight": 0.1136
-      }
-    ],
+    "new_positions": [],
+    "exited_positions": [],
     "sparkline_data": {
       "BOND": {
         "dates": [
-          "2026-11-10",
           "2026-11-11",
           "2026-11-12",
           "2026-11-13",
@@ -3149,10 +3067,10 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3181,12 +3099,12 @@
           0.4037,
           0.4037,
           0.4037,
+          0.0,
           0.0
         ]
       },
       "COMMOD": {
         "dates": [
-          "2026-11-10",
           "2026-11-11",
           "2026-11-12",
           "2026-11-13",
@@ -3215,10 +3133,10 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ],
         "values": [
-          0.1976,
           0.1976,
           0.1976,
           0.1976,
@@ -3247,12 +3165,12 @@
           0.2541,
           0.2541,
           0.2541,
+          0.2027,
           0.2027
         ]
       },
       "CREDIT": {
         "dates": [
-          "2026-11-10",
           "2026-11-11",
           "2026-11-12",
           "2026-11-13",
@@ -3281,7 +3199,8 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ],
         "values": [
           0.2972,
@@ -3292,7 +3211,6 @@
           0.2972,
           0.2972,
           0.2972,
-          0.2972,
           0.0,
           0.2972,
           0.2972,
@@ -3313,12 +3231,12 @@
           0.0,
           0.0,
           0.0,
+          0.2883,
           0.2883
         ]
       },
       "CRYPTO": {
         "dates": [
-          "2026-11-10",
           "2026-11-11",
           "2026-11-12",
           "2026-11-13",
@@ -3347,10 +3265,10 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3379,12 +3297,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "EQ_DEFN": {
         "dates": [
-          "2026-11-10",
           "2026-11-11",
           "2026-11-12",
           "2026-11-13",
@@ -3413,10 +3331,10 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ],
         "values": [
-          0.3455,
           0.3455,
           0.3455,
           0.3455,
@@ -3445,12 +3363,12 @@
           0.0,
           0.0,
           0.0,
+          0.34,
           0.34
         ]
       },
       "PM": {
         "dates": [
-          "2026-11-10",
           "2026-11-11",
           "2026-11-12",
           "2026-11-13",
@@ -3479,10 +3397,10 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-25"
         ],
         "values": [
-          0.1596,
           0.1596,
           0.1596,
           0.1596,
@@ -3511,6 +3429,7 @@
           0.3422,
           0.3422,
           0.3422,
+          0.1689,
           0.1689
         ]
       }
@@ -3683,7 +3602,23 @@
     ],
     "comparison_snapshots": {
       "1d": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
+        "weights": {
+          "GLD": 0.1689,
+          "XLP": 0.1605,
+          "XLU": 0.1795,
+          "HYG": 0.2883,
+          "DBC": 0.2027
+        },
+        "cluster_weights": {
+          "PM": 0.1689,
+          "EQ_DEFN": 0.34,
+          "CREDIT": 0.2883,
+          "COMMOD": 0.2027
+        }
+      },
+      "1w": {
+        "date": "2026-12-18",
         "weights": {
           "GLD": 0.2286,
           "SLV": 0.1136,
@@ -3697,24 +3632,8 @@
           "COMMOD": 0.2541
         }
       },
-      "1w": {
-        "date": "2026-12-17",
-        "weights": {
-          "GLD": 0.1596,
-          "XLP": 0.1651,
-          "XLU": 0.1804,
-          "HYG": 0.2972,
-          "DBC": 0.1976
-        },
-        "cluster_weights": {
-          "PM": 0.1596,
-          "EQ_DEFN": 0.3455,
-          "CREDIT": 0.2972,
-          "COMMOD": 0.1976
-        }
-      },
       "1m": {
-        "date": "2026-11-24",
+        "date": "2026-11-25",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
@@ -3746,7 +3665,7 @@
         }
       },
       "6m": {
-        "date": "2026-06-26",
+        "date": "2026-06-29",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
