@@ -365,13 +365,14 @@
       }
     ],
     "cluster_weights": {
-      "PM": 0.1689,
+      "PM": 0.1596,
       "EQ_CYCL": 0.0,
-      "EQ_DEFN": 0.34,
+      "EQ_DEFN": 0.3456,
       "EQ_GROW": 0.0,
       "EQ_INTL": 0.0,
-      "BOND": 0.2883,
-      "COMMOD": 0.2027,
+      "BOND": 0.0,
+      "CREDIT": 0.2972,
+      "COMMOD": 0.1976,
       "CRYPTO": 0.0
     },
     "weight_deltas": {
@@ -2805,7 +2806,7 @@
     "errors": []
   },
   "execution": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "execution_level": "CAUTION",
     "total_score": 5,
     "max_score": 18,
@@ -2851,9 +2852,9 @@
       "COT DBC bestätigt — COT_GOLD_COMM_NET = 0.0% — kein Conflict"
     ],
     "top_conflicting": [
-      "amihud: ILLIQUID — Wert: 86.02 — Liquiditäts-Risiko",
-      "vix_term: BACKWARDATION — Wert: 0.8797 — Liquiditäts-Risiko",
-      "GOLD_POSITION_VS_DXY — V16 hat 17% Gold/Silber aber DXY steigt +2.2%"
+      "amihud: ILLIQUID — Wert: 88.14 — Liquiditäts-Risiko",
+      "vix_term: BACKWARDATION — Wert: 0.8934 — Liquiditäts-Risiko",
+      "GOLD_POSITION_VS_DXY — V16 hat 17% Gold/Silber aber DXY steigt +2.5%"
     ],
     "recommendation_action": "EXECUTE_WITH_LIMITS",
     "recommendation_short": "Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.",
@@ -2866,82 +2867,21 @@
       "event_density_label": "LOW"
     },
     "calendar_upcoming": [],
-    "calendar_monthly": [
-      {
-        "date": "2026-12-01",
-        "event": "ISM Manufacturing PMI (November 2026)",
-        "type": "ISM_MFG",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-12-04",
-        "event": "Employment Situation (November 2026) — NFP",
-        "type": "NFP",
-        "impact": "HIGH"
-      },
-      {
-        "date": "2026-12-09",
-        "event": "FOMC Rate Decision + SEP/Dot Plot (December 2026)",
-        "type": "FOMC",
-        "impact": "HIGH"
-      },
-      {
-        "date": "2026-12-11",
-        "event": "Consumer Price Index (November 2026) — CPI",
-        "type": "CPI",
-        "impact": "HIGH"
-      },
-      {
-        "date": "2026-12-15",
-        "event": "China Industrial Production + Retail Sales (November 2026)",
-        "type": "CHINA_DATA",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-12-17",
-        "event": "ECB Governing Council Monetary Policy Meeting (December 2026)",
-        "type": "ECB",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-12-18",
-        "event": "Bank of Japan Monetary Policy Meeting Decision (December 2026)",
-        "type": "BOJ",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-12-18",
-        "event": "Quad Witching",
-        "type": "OPEX",
-        "impact": "HIGH"
-      },
-      {
-        "date": "2026-12-21",
-        "event": "PBoC Loan Prime Rate Announcement (December 2026)",
-        "type": "PBOC",
-        "impact": "MEDIUM"
-      },
-      {
-        "date": "2026-12-23",
-        "event": "GDP Third Estimate Q3 2026",
-        "type": "GDP",
-        "impact": "MEDIUM"
-      }
-    ],
-    "briefing_text": "=== EXECUTION ASSESSMENT: CAUTION (Score: 5/18) ===\n\nCONFIRMING (17):\n  • Keine HIGH-Impact Events in 48h: Nächste 14d: 0 HIGH Events\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (8):\n  • amihud: ILLIQUID: Wert: 86.02 — Liquiditäts-Risiko\n  • vix_term: BACKWARDATION: Wert: 0.8797 — Liquiditäts-Risiko\n  • GOLD_POSITION_VS_DXY: V16 hat 17% Gold/Silber aber DXY steigt +2.2%\n  • COMMODITY_VS_COPPER: V16 hat 37% Commodity-Exposure aber Copper SMA50 Falling\n  • EQUITY_TREND_DIVERGENCE: V16 hat 34% Equity aber SPY SMA50 Falling\n\nNETTO: 17 Confirming vs 8 Conflicting.\n\nEMPFEHLUNG: Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.\n\n(Fallback-Text — LLM nicht verfügbar)",
+    "calendar_monthly": [],
+    "briefing_text": "=== EXECUTION ASSESSMENT: CAUTION (Score: 5/18) ===\n\nCONFIRMING (17):\n  • Keine HIGH-Impact Events in 48h: Nächste 14d: 0 HIGH Events\n  • COT HYG bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT DBC bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n  • COT XLU bestätigt: COT_SP500_COMM_NET = -0.1% — kein Conflict\n  • COT GLD bestätigt: COT_GOLD_COMM_NET = 0.0% — kein Conflict\n\nCONFLICTING (8):\n  • amihud: ILLIQUID: Wert: 88.14 — Liquiditäts-Risiko\n  • vix_term: BACKWARDATION: Wert: 0.8934 — Liquiditäts-Risiko\n  • GOLD_POSITION_VS_DXY: V16 hat 17% Gold/Silber aber DXY steigt +2.5%\n  • COMMODITY_VS_COPPER: V16 hat 37% Commodity-Exposure aber Copper SMA50 Falling\n  • EQUITY_TREND_DIVERGENCE: V16 hat 34% Equity aber SPY SMA50 Falling\n\nNETTO: 17 Confirming vs 8 Conflicting.\n\nEMPFEHLUNG: Ausfuehren mit Limit-Orders. Position-Size pruefen vor Execution.\n\n(Fallback-Text — LLM nicht verfügbar)",
     "would_change_my_mind": {
       "execute_if": [],
       "hold_if": []
     }
   },
   "rotation": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "status": "ALIGNED",
     "mode": "STABLE",
     "total_absolute_delta_pp": 0.0,
     "material_shifts_count": 0,
-    "days_since_material_rotation": 7,
-    "days_since_state_change": 7,
+    "days_since_material_rotation": 8,
+    "days_since_state_change": 8,
     "trigger": {
       "type": "NONE",
       "label": "Keine materielle Rotation",
@@ -3071,7 +3011,6 @@
     "sparkline_data": {
       "BOND": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -3100,10 +3039,10 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "values": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -3132,12 +3071,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "COMMOD": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -3166,10 +3105,10 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "values": [
-          0.1976,
           0.1976,
           0.1976,
           0.1976,
@@ -3193,6 +3132,7 @@
           0.2541,
           0.2541,
           0.2541,
+          0.2027,
           0.2027,
           0.2027,
           0.2027,
@@ -3203,7 +3143,6 @@
       },
       "CREDIT": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -3232,13 +3171,13 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "values": [
           0.2972,
           0.2972,
           0.2972,
-          0.2972,
           0.0,
           0.2972,
           0.2972,
@@ -3259,6 +3198,7 @@
           0.0,
           0.0,
           0.0,
+          0.2883,
           0.2883,
           0.2883,
           0.2883,
@@ -3269,7 +3209,6 @@
       },
       "CRYPTO": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -3298,14 +3237,15 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "values": [
           0.0,
           0.0,
           0.0,
-          0.0,
           0.2893,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3335,7 +3275,6 @@
       },
       "EQ_DEFN": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -3364,10 +3303,10 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "values": [
-          0.3455,
           0.3455,
           0.3455,
           0.3455,
@@ -3396,12 +3335,12 @@
           0.34,
           0.34,
           0.34,
+          0.34,
           0.34
         ]
       },
       "PM": {
         "dates": [
-          "2026-11-17",
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
@@ -3430,10 +3369,10 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "values": [
-          0.1596,
           0.1596,
           0.1596,
           0.1596,
@@ -3457,6 +3396,7 @@
           0.3422,
           0.3422,
           0.3422,
+          0.1689,
           0.1689,
           0.1689,
           0.1689,
@@ -3634,7 +3574,7 @@
     ],
     "comparison_snapshots": {
       "1d": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "weights": {
           "GLD": 0.1689,
           "XLP": 0.1605,
@@ -3650,7 +3590,7 @@
         }
       },
       "1w": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "weights": {
           "GLD": 0.1689,
           "XLP": 0.1605,
@@ -3698,7 +3638,7 @@
         }
       },
       "6m": {
-        "date": "2026-07-03",
+        "date": "2026-07-06",
         "weights": {
           "GLD": 0.1596,
           "XLP": 0.1651,
